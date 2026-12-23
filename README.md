@@ -59,6 +59,7 @@ New here? Start at [Stage 0](#stage-0-foundations) and work down.
 - [Contributing](#contributing)
 - [Disclaimer](#disclaimer)
 - [License](#license)
+- [Star History](#star-history)
 
 ## Roadmap
 
@@ -373,7 +374,9 @@ Resources that cover more than one step.
 
 ## Contributing
 
-Contributions are welcome. Read the [contribution guide](CONTRIBUTING.md) to learn how to suggest a resource, report a broken link or fix a mistake.
+Know a good resource? Add one line under the right step and open a pull request, or run `/add-ba-resource <link>` in Claude Code.
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the format and full guide.
 
 ## Disclaimer
 
@@ -388,3 +391,12 @@ The roadmap follows the structure of BABOK Guide v3. The learning order and reso
     Creative Commons Attribution 4.0 International License (CC BY 4.0)
 
     http://creativecommons.org/licenses/by/4.0/
+
+## Star History
+
+<a href="https://www.star-history.com/#zen8labs/awesome-business-analyst&Date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=zen8labs/awesome-business-analyst&type=Date&theme=dark">
+    <img alt="Star history chart" src="https://api.star-history.com/svg?repos=zen8labs/awesome-business-analyst&type=Date" width="600">
+  </picture>
+</a>
