@@ -68,7 +68,7 @@ New here? Start at [Stage 0](#stage-0-foundations) and work down.
 
 ## Learning Path
 
-**Legend:** 📄 Article · 🎓 Course · 🎥 Video · 📚 Book · 🛠️ Tool or template · ⭐ Start here · 💰 Paid
+**Legend:** 📄 Article · 🎓 Course · 🎥 Video · 📚 Book · 🛠️ Tool or template · 🌐 Website or community · 🏅 Certification · ⭐ Start here · 💰 Paid
 
 
 

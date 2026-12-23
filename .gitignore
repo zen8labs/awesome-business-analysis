@@ -4,3 +4,6 @@ __pycache__/
 # Keep copyrighted PDFs (such as the BABOK Guide) out of the repo
 *.pdf
 !ba-roadmap.pdf
+
+# Personal Claude Code settings
+.claude/settings.local.json

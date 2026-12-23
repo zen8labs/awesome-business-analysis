@@ -41,6 +41,8 @@ Add one resource per line:
 | 🎥 | Video |
 | 📚 | Book |
 | 🛠️ | Tool or template |
+| 🌐 | Website, blog, channel or community |
+| 🏅 | Certification |
 | ⭐ | Start here: at most one per step, placed after the type icon |
 | 💰 | Paid, placed after the other icons |
 
@@ -91,6 +93,16 @@ Guidelines:
    ```
 
 4. Open a pull request against `main`.
+
+### With Claude Code
+
+This repo includes a [`add-ba-resource` skill](.claude/skills/add-ba-resource/SKILL.md). Open the repo in Claude Code and type `/add-ba-resource` followed by a link, or ask Claude to fix an existing entry. Claude suggests the right step, writes the line in the right format and checks it. Please still review the result yourself.
+
+You can also run the format check on its own (requires Python 3.8 or later):
+
+```bash
+python3 .claude/skills/add-ba-resource/scripts/check_format.py
+```
 
 ## Pull request checklist
 
