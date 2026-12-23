@@ -58,6 +58,7 @@ New here? Start at [Stage 0](#stage-0-foundations) and work down.
   - [Certifications](#certifications)
 - [Contributing](#contributing)
 - [Disclaimer](#disclaimer)
+- [License](#license)
 
 ## Roadmap
 
@@ -381,3 +382,13 @@ Contributions are welcome. Open an issue or a pull request to suggest a resource
 ## Disclaimer
 
 The roadmap follows the structure of BABOK Guide v3. The learning order and resources are additions that are not in the book. This repo does not contain the BABOK Guide; get the official copy from [IIBA](https://www.iiba.org/). BABOK is a trademark of the International Institute of Business Analysis. This repo is not affiliated with or endorsed by IIBA.
+
+## License
+
+*The code and resources in this repository are provided to you under an open source license.*
+
+    Copyright 2026 Zen8Labs
+
+    Creative Commons Attribution 4.0 International License (CC BY 4.0)
+
+    http://creativecommons.org/licenses/by/4.0/
