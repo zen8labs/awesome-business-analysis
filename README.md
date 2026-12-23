@@ -20,28 +20,28 @@ New here? Start at [Stage 0](#stage-0-foundations) and work down.
 - [Roadmap](#roadmap)
 - [Learning Path](#learning-path)
   - [Stage 0: Foundations](#stage-0-foundations)
-    - [1. BA Foundations](#ba-foundations)
+    - [1. BA Foundations](#1-ba-foundations)
   - [Stage 1: Get Information](#stage-1-get-information)
-    - [2. Understand Stakeholders](#understand-stakeholders)
-    - [3. Elicit Information](#elicit-information)
-    - [4. Confirm and Communicate](#confirm-and-communicate)
+    - [2. Understand Stakeholders](#2-understand-stakeholders)
+    - [3. Elicit Information](#3-elicit-information)
+    - [4. Confirm and Communicate](#4-confirm-and-communicate)
   - [Stage 2: Find the Right Problem](#stage-2-find-the-right-problem)
-    - [5. Analyze the Current State](#analyze-the-current-state)
-    - [6. Goals and Scope](#goals-and-scope)
+    - [5. Analyze the Current State](#5-analyze-the-current-state)
+    - [6. Goals and Scope](#6-goals-and-scope)
   - [Stage 3: Plan and Ground Rules](#stage-3-plan-and-ground-rules)
-    - [7. Plan the BA Work](#plan-the-ba-work)
+    - [7. Plan the BA Work](#7-plan-the-ba-work)
   - [Stage 4: Write and Model](#stage-4-write-and-model)
-    - [8. Write Requirements](#write-requirements)
-    - [9. Deeper Modelling](#deeper-modelling)
-    - [10. Check Requirements](#check-requirements)
+    - [8. Write Requirements](#8-write-requirements)
+    - [9. Deeper Modelling](#9-deeper-modelling)
+    - [10. Check Requirements](#10-check-requirements)
   - [Stage 5: Keep Requirements Alive](#stage-5-keep-requirements-alive)
-    - [11. Manage Requirements](#manage-requirements)
+    - [11. Manage Requirements](#11-manage-requirements)
   - [Stage 6: Solution and Value](#stage-6-solution-and-value)
-    - [12. Choose a Solution](#choose-a-solution)
-    - [13. Evaluate After Launch](#evaluate-after-launch)
+    - [12. Choose a Solution](#12-choose-a-solution)
+    - [13. Evaluate After Launch](#13-evaluate-after-launch)
   - [Stage 7: Improve and Specialize](#stage-7-improve-and-specialize)
-    - [14. Improve Your BA Practice](#improve-your-ba-practice)
-    - [15. Build Core Competencies](#build-core-competencies)
+    - [14. Improve Your BA Practice](#14-improve-your-ba-practice)
+    - [15. Build Core Competencies](#15-build-core-competencies)
 - [Specializations](#specializations)
   - [Agile](#agile)
   - [Business Intelligence](#business-intelligence)
@@ -51,10 +51,10 @@ New here? Start at [Stage 0](#stage-0-foundations) and work down.
 - [General Resources](#general-resources)
   - [Books](#books)
   - [Courses](#courses)
-  - [Blogs and Websites](#blogs)
-  - [YouTube Channels](#youtube)
+  - [Blogs and Websites](#blogs-and-websites)
+  - [YouTube Channels](#youtube-channels)
   - [Communities](#communities)
-  - [Templates and Tools](#tools)
+  - [Templates and Tools](#templates-and-tools)
   - [Certifications](#certifications)
 - [Contributing](#contributing)
 - [Disclaimer](#disclaimer)
@@ -373,11 +373,7 @@ Resources that cover more than one step.
 
 ## Contributing
 
-Contributions are welcome. Open an issue or a pull request to suggest a resource, report a broken link or fix a mistake.
-
-- Add one resource per line, in this format: `- 📄 [Title](link) - Author or site. Why it is worth it.`
-- Put it under the step it helps with most, and check that it isn't already listed.
-- Only suggest resources you have used yourself, and mark paid ones with 💰.
+Contributions are welcome. Read the [contribution guide](CONTRIBUTING.md) to learn how to suggest a resource, report a broken link or fix a mistake.
 
 ## Disclaimer
 
