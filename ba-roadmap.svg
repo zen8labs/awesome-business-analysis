@@ -1,0 +1,466 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 4207" width="1200" height="4207" font-family="'Helvetica Neue',Arial,sans-serif"><rect width="1200" height="4207" fill="#fff"/><path d="M600 135C600 223.0 555 223.0 555 311.0" fill="none" stroke="#3B78D8" stroke-width="3"/>
+<path d="M430.0 331.0C400.0 331.0 400.0 283.0 370 283.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M430.0 331.0C400.0 331.0 400.0 325.0 370 325.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M430.0 331.0C400.0 331.0 400.0 367.0 370 367.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M430.0 331.0C400.0 331.0 400.0 409.0 370 409.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M680.0 331.0C755.0 331.0 755.0 346.0 830 346.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M555 405.0C555 481.0 645 481.0 645 557.0" fill="none" stroke="#3B78D8" stroke-width="3"/>
+<path d="M520.0 577.0C445.0 577.0 445.0 561.0 370 561.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M520.0 577.0C445.0 577.0 445.0 603.0 370 603.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M770.0 577.0C800.0 577.0 800.0 561.0 830 561.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M770.0 577.0C800.0 577.0 800.0 603.0 830 603.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M645 631.0C645 738.5 555 738.5 555 846.0" fill="none" stroke="#3B78D8" stroke-width="3"/>
+<path d="M430.0 866.0C400.0 866.0 400.0 872.0 370 872.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M430.0 866.0C400.0 866.0 400.0 914.0 370 914.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M680.0 866.0C755.0 866.0 755.0 704.0 830 704.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M680.0 866.0C755.0 866.0 755.0 746.0 830 746.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M680.0 866.0C755.0 866.0 755.0 788.0 830 788.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M680.0 866.0C755.0 866.0 755.0 830.0 830 830.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M680.0 866.0C755.0 866.0 755.0 872.0 830 872.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M680.0 866.0C755.0 866.0 755.0 914.0 830 914.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M680.0 866.0C755.0 866.0 755.0 956.0 830 956.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M680.0 866.0C755.0 866.0 755.0 998.0 830 998.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M680.0 866.0C755.0 866.0 755.0 1040.0 830 1040.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M680.0 866.0C755.0 866.0 755.0 1082.0 830 1082.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M555 940.0C555 1042.5 645 1042.5 645 1145.0" fill="none" stroke="#3B78D8" stroke-width="3"/>
+<path d="M520.0 1165.0C445.0 1165.0 445.0 1171.0 370 1171.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M520.0 1165.0C445.0 1165.0 445.0 1213.0 370 1213.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M770.0 1165.0C800.0 1165.0 800.0 1171.0 830 1171.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M770.0 1165.0C800.0 1165.0 800.0 1213.0 830 1213.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M645 1239.0C645 1318.5 555 1318.5 555 1398.0" fill="none" stroke="#3B78D8" stroke-width="3"/>
+<path d="M430.0 1418.0C400.0 1418.0 400.0 1433.0 370 1433.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M680.0 1418.0C755.0 1418.0 755.0 1328.0 830 1328.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M680.0 1418.0C755.0 1418.0 755.0 1370.0 830 1370.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M680.0 1418.0C755.0 1418.0 755.0 1412.0 830 1412.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M680.0 1418.0C755.0 1418.0 755.0 1454.0 830 1454.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M680.0 1418.0C755.0 1418.0 755.0 1496.0 830 1496.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M680.0 1418.0C755.0 1418.0 755.0 1538.0 830 1538.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M555 1492.0C555 1563.0 645 1563.0 645 1634.0" fill="none" stroke="#3B78D8" stroke-width="3"/>
+<path d="M520.0 1654.0C445.0 1654.0 445.0 1639.0 370 1639.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M520.0 1654.0C445.0 1654.0 445.0 1681.0 370 1681.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M520.0 1654.0C445.0 1654.0 445.0 1723.0 370 1723.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M770.0 1654.0C800.0 1654.0 800.0 1618.0 830 1618.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M770.0 1654.0C800.0 1654.0 800.0 1660.0 830 1660.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M770.0 1654.0C800.0 1654.0 800.0 1702.0 830 1702.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M770.0 1654.0C800.0 1654.0 800.0 1744.0 830 1744.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M645 1728.0C645 1797.5 555 1797.5 555 1867.0" fill="none" stroke="#3B78D8" stroke-width="3"/>
+<path d="M430.0 1887.0C400.0 1887.0 400.0 1850.0 370 1850.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M430.0 1887.0C400.0 1887.0 400.0 1892.0 370 1892.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M430.0 1887.0C400.0 1887.0 400.0 1934.0 370 1934.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M680.0 1887.0C755.0 1887.0 755.0 1850.0 830 1850.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M680.0 1887.0C755.0 1887.0 755.0 1892.0 830 1892.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M680.0 1887.0C755.0 1887.0 755.0 1934.0 830 1934.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M555 1941.0C555 2025.5 645 2025.5 645 2110.0" fill="none" stroke="#3B78D8" stroke-width="3"/>
+<path d="M520.0 2130.0C445.0 2130.0 445.0 2145.0 370 2145.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M770.0 2130.0C800.0 2130.0 800.0 2040.0 830 2040.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M770.0 2130.0C800.0 2130.0 800.0 2082.0 830 2082.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M770.0 2130.0C800.0 2130.0 800.0 2124.0 830 2124.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M770.0 2130.0C800.0 2130.0 800.0 2166.0 830 2166.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M770.0 2130.0C800.0 2130.0 800.0 2208.0 830 2208.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M770.0 2130.0C800.0 2130.0 800.0 2250.0 830 2250.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M645 2204.0C645 2321.0 555 2321.0 555 2438.0" fill="none" stroke="#3B78D8" stroke-width="3"/>
+<path d="M430.0 2458.0C400.0 2458.0 400.0 2418.0 370 2418.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M430.0 2458.0C400.0 2458.0 400.0 2506.0 370 2506.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M680.0 2458.0C755.0 2458.0 755.0 2397.0 830 2397.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M680.0 2458.0C755.0 2458.0 755.0 2573.0 830 2573.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M555 2532.0C555 2617.5 645 2617.5 645 2703.0" fill="none" stroke="#3B78D8" stroke-width="3"/>
+<path d="M520.0 2723.0C445.0 2723.0 445.0 2729.0 370 2729.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M520.0 2723.0C445.0 2723.0 445.0 2771.0 370 2771.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M770.0 2723.0C800.0 2723.0 800.0 2750.0 830 2750.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M645 2797.0C645 2866.0 555 2866.0 555 2935.0" fill="none" stroke="#3B78D8" stroke-width="3"/>
+<path d="M430.0 2955.0C400.0 2955.0 400.0 2886.0 370 2886.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M430.0 2955.0C400.0 2955.0 400.0 2928.0 370 2928.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M430.0 2955.0C400.0 2955.0 400.0 2970.0 370 2970.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M430.0 2955.0C400.0 2955.0 400.0 3012.0 370 3012.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M430.0 2955.0C400.0 2955.0 400.0 3054.0 370 3054.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M680.0 2955.0C755.0 2955.0 755.0 2949.0 830 2949.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M680.0 2955.0C755.0 2955.0 755.0 2991.0 830 2991.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M555 3029.0C555 3108.5 645 3108.5 645 3188.0" fill="none" stroke="#3B78D8" stroke-width="3"/>
+<path d="M520.0 3208.0C445.0 3208.0 445.0 3202.0 370 3202.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M520.0 3208.0C445.0 3208.0 445.0 3244.0 370 3244.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M770.0 3208.0C800.0 3208.0 800.0 3160.0 830 3160.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M770.0 3208.0C800.0 3208.0 800.0 3202.0 830 3202.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M770.0 3208.0C800.0 3208.0 800.0 3244.0 830 3244.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M770.0 3208.0C800.0 3208.0 800.0 3286.0 830 3286.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M645 3282.0C645 3342.5 555 3342.5 555 3403.0" fill="none" stroke="#3B78D8" stroke-width="3"/>
+<path d="M430.0 3423.0C400.0 3423.0 400.0 3366.0 370 3366.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M430.0 3423.0C400.0 3423.0 400.0 3408.0 370 3408.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M430.0 3423.0C400.0 3423.0 400.0 3450.0 370 3450.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M430.0 3423.0C400.0 3423.0 400.0 3492.0 370 3492.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M430.0 3423.0C400.0 3423.0 400.0 3534.0 370 3534.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M680.0 3423.0C755.0 3423.0 755.0 3450.0 830 3450.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M555 3497.0C555 3577.0 645 3577.0 645 3657.0" fill="none" stroke="#3B78D8" stroke-width="3"/>
+<path d="M520.0 3677.0C445.0 3677.0 445.0 3682.0 370 3682.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M770.0 3677.0C800.0 3677.0 800.0 3682.0 830 3682.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M645 3731.0C645 3765.0 555 3765.0 555 3799.0" fill="none" stroke="#3B78D8" stroke-width="3"/>
+<path d="M430.0 3819.0C400.0 3819.0 400.0 3804.0 370 3804.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M430.0 3819.0C400.0 3819.0 400.0 3846.0 370 3846.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M430.0 3819.0C400.0 3819.0 400.0 3888.0 370 3888.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M680.0 3819.0C755.0 3819.0 755.0 3804.0 830 3804.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M680.0 3819.0C755.0 3819.0 755.0 3846.0 830 3846.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M680.0 3819.0C755.0 3819.0 755.0 3888.0 830 3888.0" fill="none" stroke="#3B78D8" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M555 3893.0C555 3929.0 600 3929.0 600 3965" fill="none" stroke="#3B78D8" stroke-width="3"/>
+<path d="M600 4111V4153" stroke="#3B78D8" stroke-width="3" stroke-dasharray="2 6" stroke-linecap="round"/>
+<text x="600" y="92" font-size="34" font-weight="700" fill="#111" text-anchor="middle">Business Analyst</text>
+<text x="600" y="120" font-size="15" font-weight="400" fill="#444" text-anchor="middle">A learning path based on BABOK Guide v3</text>
+<rect x="40" y="40" width="330" height="146" rx="5" fill="#fff" stroke="#111" stroke-width="2"/>
+<circle cx="62" cy="64" r="9" fill="#8450E8"/><path d="M58 64l3 3.5 5-6.5" fill="none" stroke="#fff" stroke-width="2"/>
+<text x="80" y="69" font-size="14" font-weight="400" fill="#111" text-anchor="start">Techniques to learn first</text>
+<circle cx="62" cy="92" r="9" fill="#4B7A2B"/><path d="M58 92l3 3.5 5-6.5" fill="none" stroke="#fff" stroke-width="2"/>
+<text x="80" y="97" font-size="14" font-weight="400" fill="#111" text-anchor="start">Techniques to learn next</text>
+<circle cx="62" cy="120" r="9" fill="#929292"/><path d="M58 120l3 3.5 5-6.5" fill="none" stroke="#fff" stroke-width="2"/>
+<text x="80" y="125" font-size="14" font-weight="400" fill="#111" text-anchor="start">Techniques to learn when needed</text>
+<rect x="53" y="139" width="18" height="12" rx="2" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="80" y="150" font-size="14" font-weight="400" fill="#111" text-anchor="start">No badge: task or topic</text>
+<text x="53" y="174" font-size="13" font-weight="400" fill="#555" text-anchor="start">Numbers are BABOK sections</text>
+<rect x="830" y="40" width="330" height="88" rx="5" fill="#fff" stroke="#111" stroke-width="2"/>
+<text x="995" y="68" font-size="14" font-weight="400" fill="#111" text-anchor="middle">The white box under each step</text>
+<text x="995" y="90" font-size="14" font-weight="400" fill="#111" text-anchor="middle">is what you should produce yourself.</text>
+<text x="995" y="113" font-size="14" font-weight="600" fill="#111" text-anchor="middle">Resources for each step: README.md</text>
+<rect x="455.0" y="267.0" width="200" height="28" rx="14" fill="#222" stroke="#222" stroke-width="2"/>
+<text x="555" y="286.0" font-size="14" font-weight="600" fill="#fff" text-anchor="middle">Stage 0: Foundations</text>
+<rect x="430.0" y="311.0" width="250" height="94" rx="5" fill="#fff" stroke="#111" stroke-width="2"/>
+<rect x="430.0" y="311.0" width="250" height="40" rx="5" fill="#FFFF4D" stroke="#111" stroke-width="2"/>
+<text x="555" y="337.0" font-size="16" font-weight="600" fill="#111" text-anchor="middle">BA foundations</text>
+<text x="555" y="373.0" font-size="13" font-weight="400" fill="#333" text-anchor="middle">One page describing a problem</text>
+<text x="555" y="393.0" font-size="13" font-weight="400" fill="#333" text-anchor="middle">with the 6 BACCM concepts</text>
+<rect x="40" y="266.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="205.0" y="288.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">Ch.1</tspan>  What is business analysis?</text>
+<rect x="40" y="308.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="205.0" y="330.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">2.1</tspan>  BACCM: 6 core concepts</text>
+<rect x="40" y="350.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="205.0" y="372.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">2.4</tspan>  Stakeholder roles</text>
+<rect x="40" y="392.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="205.0" y="414.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">2.5</tspan>  Requirements and designs</text>
+<rect x="830" y="241.0" width="330" height="210" rx="5" fill="#fff" stroke="#111" stroke-width="2"/>
+<text x="995.0" y="265.0" font-size="14" font-weight="600" fill="#111" text-anchor="middle">4 requirement types (2.3)</text>
+<rect x="842" y="279.0" width="306" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="995.0" y="301.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle">Business</text>
+<rect x="842" y="321.0" width="306" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="995.0" y="343.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle">Stakeholder</text>
+<rect x="842" y="363.0" width="306" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="995.0" y="385.0" font-size="13" font-weight="500" fill="#111" text-anchor="middle">Solution: functional, non-functional</text>
+<rect x="842" y="405.0" width="306" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="995.0" y="427.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle">Transition</text>
+<rect x="527.0" y="513.0" width="236" height="28" rx="14" fill="#222" stroke="#222" stroke-width="2"/>
+<text x="645" y="532.0" font-size="14" font-weight="600" fill="#fff" text-anchor="middle">Stage 1: Get information</text>
+<rect x="520.0" y="557.0" width="250" height="74" rx="5" fill="#fff" stroke="#111" stroke-width="2"/>
+<rect x="520.0" y="557.0" width="250" height="40" rx="5" fill="#FFFF4D" stroke="#111" stroke-width="2"/>
+<text x="645" y="583.0" font-size="16" font-weight="600" fill="#111" text-anchor="middle">Understand stakeholders</text>
+<text x="645" y="619.0" font-size="13" font-weight="400" fill="#333" text-anchor="middle">Stakeholder matrix, RACI</text>
+<rect x="40" y="544.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="205.0" y="566.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">3.2</tspan>  Plan Stakeholder Engagement</text>
+<rect x="40" y="586.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="205.0" y="608.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">4.5</tspan>  Manage Stakeholder Collaboration</text>
+<rect x="830" y="544.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="995.0" y="566.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">10.43</tspan>  Stakeholder List, Map, Personas</text>
+<circle cx="1160" cy="561.0" r="9" fill="#8450E8"/><path d="M1156 561.0l3 3.5 5-6.5" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="830" y="586.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="995.0" y="608.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">10.32</tspan>  Organizational Modelling</text>
+<circle cx="1160" cy="603.0" r="9" fill="#929292"/><path d="M1156 603.0l3 3.5 5-6.5" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="430.0" y="846.0" width="250" height="94" rx="5" fill="#fff" stroke="#111" stroke-width="2"/>
+<rect x="430.0" y="846.0" width="250" height="40" rx="5" fill="#FFFF4D" stroke="#111" stroke-width="2"/>
+<text x="555" y="872.0" font-size="16" font-weight="600" fill="#111" text-anchor="middle">Elicit information</text>
+<text x="555" y="908.0" font-size="13" font-weight="400" fill="#333" text-anchor="middle">Question set, notes from</text>
+<text x="555" y="928.0" font-size="13" font-weight="400" fill="#333" text-anchor="middle">a real interview</text>
+<rect x="40" y="855.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="205.0" y="877.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">4.1</tspan>  Prepare for Elicitation</text>
+<rect x="40" y="897.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="205.0" y="919.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">4.2</tspan>  Conduct Elicitation</text>
+<rect x="830" y="687.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="995.0" y="709.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">10.25</tspan>  Interviews</text>
+<circle cx="1160" cy="704.0" r="9" fill="#8450E8"/><path d="M1156 704.0l3 3.5 5-6.5" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="830" y="729.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="995.0" y="751.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">10.50</tspan>  Workshops</text>
+<circle cx="1160" cy="746.0" r="9" fill="#8450E8"/><path d="M1156 746.0l3 3.5 5-6.5" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="830" y="771.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="995.0" y="793.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">10.18</tspan>  Document Analysis</text>
+<circle cx="1160" cy="788.0" r="9" fill="#8450E8"/><path d="M1156 788.0l3 3.5 5-6.5" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="830" y="813.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="995.0" y="835.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">10.45</tspan>  Survey or Questionnaire</text>
+<circle cx="1160" cy="830.0" r="9" fill="#4B7A2B"/><path d="M1156 830.0l3 3.5 5-6.5" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="830" y="855.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="995.0" y="877.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">10.5</tspan>  Brainstorming</text>
+<circle cx="1160" cy="872.0" r="9" fill="#4B7A2B"/><path d="M1156 872.0l3 3.5 5-6.5" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="830" y="897.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="995.0" y="919.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">10.31</tspan>  Observation</text>
+<circle cx="1160" cy="914.0" r="9" fill="#4B7A2B"/><path d="M1156 914.0l3 3.5 5-6.5" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="830" y="939.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="995.0" y="961.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">10.29</tspan>  Mind Mapping</text>
+<circle cx="1160" cy="956.0" r="9" fill="#4B7A2B"/><path d="M1156 956.0l3 3.5 5-6.5" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="830" y="981.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="995.0" y="1003.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">10.21</tspan>  Focus Groups</text>
+<circle cx="1160" cy="998.0" r="9" fill="#929292"/><path d="M1156 998.0l3 3.5 5-6.5" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="830" y="1023.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="995.0" y="1045.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">10.10</tspan>  Collaborative Games</text>
+<circle cx="1160" cy="1040.0" r="9" fill="#929292"/><path d="M1156 1040.0l3 3.5 5-6.5" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="830" y="1065.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="995.0" y="1087.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">10.14</tspan>  Data Mining</text>
+<circle cx="1160" cy="1082.0" r="9" fill="#929292"/><path d="M1156 1082.0l3 3.5 5-6.5" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="520.0" y="1145.0" width="250" height="94" rx="5" fill="#fff" stroke="#111" stroke-width="2"/>
+<rect x="520.0" y="1145.0" width="250" height="40" rx="5" fill="#FFFF4D" stroke="#111" stroke-width="2"/>
+<text x="645" y="1171.0" font-size="16" font-weight="600" fill="#111" text-anchor="middle">Confirm and communicate</text>
+<text x="645" y="1207.0" font-size="13" font-weight="400" fill="#333" text-anchor="middle">Confirmed interview notes,</text>
+<text x="645" y="1227.0" font-size="13" font-weight="400" fill="#333" text-anchor="middle">glossary</text>
+<rect x="40" y="1154.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="205.0" y="1176.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">4.3</tspan>  Confirm Elicitation Results</text>
+<rect x="40" y="1196.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="205.0" y="1218.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">4.4</tspan>  Communicate BA Information</text>
+<rect x="830" y="1154.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="995.0" y="1176.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">10.23</tspan>  Glossary</text>
+<circle cx="1160" cy="1171.0" r="9" fill="#8450E8"/><path d="M1156 1171.0l3 3.5 5-6.5" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="830" y="1196.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="995.0" y="1218.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">10.11</tspan>  Concept Modelling</text>
+<circle cx="1160" cy="1213.0" r="9" fill="#929292"/><path d="M1156 1213.0l3 3.5 5-6.5" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="405.5" y="1354.0" width="299" height="28" rx="14" fill="#222" stroke="#222" stroke-width="2"/>
+<text x="555" y="1373.0" font-size="14" font-weight="600" fill="#fff" text-anchor="middle">Stage 2: Find the right problem</text>
+<rect x="430.0" y="1398.0" width="250" height="94" rx="5" fill="#fff" stroke="#111" stroke-width="2"/>
+<rect x="430.0" y="1398.0" width="250" height="40" rx="5" fill="#FFFF4D" stroke="#111" stroke-width="2"/>
+<text x="555" y="1424.0" font-size="16" font-weight="600" fill="#111" text-anchor="middle">Analyze the current state</text>
+<text x="555" y="1460.0" font-size="13" font-weight="400" fill="#333" text-anchor="middle">As-is diagram,</text>
+<text x="555" y="1480.0" font-size="13" font-weight="400" fill="#333" text-anchor="middle">need statement</text>
+<rect x="40" y="1416.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="205.0" y="1438.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">6.1</tspan>  Analyze Current State</text>
+<rect x="830" y="1311.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="995.0" y="1333.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">10.40</tspan>  Root Cause Analysis</text>
+<circle cx="1160" cy="1328.0" r="9" fill="#8450E8"/><path d="M1156 1328.0l3 3.5 5-6.5" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="830" y="1353.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="995.0" y="1375.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">10.35</tspan>  Process Modelling (as-is, to-be)</text>
+<circle cx="1160" cy="1370.0" r="9" fill="#8450E8"/><path d="M1156 1370.0l3 3.5 5-6.5" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="830" y="1395.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="995.0" y="1417.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">10.34</tspan>  Process Analysis</text>
+<circle cx="1160" cy="1412.0" r="9" fill="#4B7A2B"/><path d="M1156 1412.0l3 3.5 5-6.5" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="830" y="1437.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="995.0" y="1459.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">10.46</tspan>  SWOT Analysis</text>
+<circle cx="1160" cy="1454.0" r="9" fill="#929292"/><path d="M1156 1454.0l3 3.5 5-6.5" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="830" y="1479.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="995.0" y="1501.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">10.6</tspan>  Business Capability Analysis</text>
+<circle cx="1160" cy="1496.0" r="9" fill="#929292"/><path d="M1156 1496.0l3 3.5 5-6.5" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="830" y="1521.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="995.0" y="1543.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">10.4</tspan>  Benchmarking and Market Analysis</text>
+<circle cx="1160" cy="1538.0" r="9" fill="#929292"/><path d="M1156 1538.0l3 3.5 5-6.5" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="520.0" y="1634.0" width="250" height="94" rx="5" fill="#fff" stroke="#111" stroke-width="2"/>
+<rect x="520.0" y="1634.0" width="250" height="40" rx="5" fill="#FFFF4D" stroke="#111" stroke-width="2"/>
+<text x="645" y="1660.0" font-size="16" font-weight="600" fill="#111" text-anchor="middle">Goals and scope</text>
+<text x="645" y="1696.0" font-size="13" font-weight="400" fill="#333" text-anchor="middle">SMART objectives, scope,</text>
+<text x="645" y="1716.0" font-size="13" font-weight="400" fill="#333" text-anchor="middle">risk list</text>
+<rect x="40" y="1622.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="205.0" y="1644.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">6.2</tspan>  Define Future State</text>
+<rect x="40" y="1664.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="205.0" y="1686.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">6.3</tspan>  Assess Risks</text>
+<rect x="40" y="1706.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="205.0" y="1728.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">6.4</tspan>  Define Change Strategy</text>
+<rect x="830" y="1601.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="995.0" y="1623.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">10.41</tspan>  Scope Modelling</text>
+<circle cx="1160" cy="1618.0" r="9" fill="#8450E8"/><path d="M1156 1618.0l3 3.5 5-6.5" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="830" y="1643.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="995.0" y="1665.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">10.28</tspan>  Metrics and KPIs</text>
+<circle cx="1160" cy="1660.0" r="9" fill="#4B7A2B"/><path d="M1156 1660.0l3 3.5 5-6.5" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="830" y="1685.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="995.0" y="1707.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">10.38</tspan>  Risk Analysis and Management</text>
+<circle cx="1160" cy="1702.0" r="9" fill="#4B7A2B"/><path d="M1156 1702.0l3 3.5 5-6.5" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="830" y="1727.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="995.0" y="1749.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">10.8</tspan>  Business Model Canvas</text>
+<circle cx="1160" cy="1744.0" r="9" fill="#929292"/><path d="M1156 1744.0l3 3.5 5-6.5" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="410.0" y="1823.0" width="290" height="28" rx="14" fill="#222" stroke="#222" stroke-width="2"/>
+<text x="555" y="1842.0" font-size="14" font-weight="600" fill="#fff" text-anchor="middle">Stage 3: Plan and ground rules</text>
+<rect x="430.0" y="1867.0" width="250" height="74" rx="5" fill="#fff" stroke="#111" stroke-width="2"/>
+<rect x="430.0" y="1867.0" width="250" height="40" rx="5" fill="#FFFF4D" stroke="#111" stroke-width="2"/>
+<text x="555" y="1893.0" font-size="16" font-weight="600" fill="#111" text-anchor="middle">Plan the BA work</text>
+<text x="555" y="1929.0" font-size="13" font-weight="400" fill="#333" text-anchor="middle">A one-page BA plan</text>
+<rect x="40" y="1833.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="205.0" y="1855.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">3.1</tspan>  Plan BA Approach</text>
+<rect x="40" y="1875.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="205.0" y="1897.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">3.3</tspan>  Plan BA Governance</text>
+<rect x="40" y="1917.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="205.0" y="1939.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">3.4</tspan>  Plan BA Information Management</text>
+<rect x="830" y="1833.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="995.0" y="1855.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">10.26</tspan>  Item Tracking</text>
+<circle cx="1160" cy="1850.0" r="9" fill="#8450E8"/><path d="M1156 1850.0l3 3.5 5-6.5" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="830" y="1875.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="995.0" y="1897.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">10.19</tspan>  Estimation</text>
+<circle cx="1160" cy="1892.0" r="9" fill="#4B7A2B"/><path d="M1156 1892.0l3 3.5 5-6.5" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="830" y="1917.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="995.0" y="1939.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">10.22</tspan>  Functional Decomposition</text>
+<circle cx="1160" cy="1934.0" r="9" fill="#4B7A2B"/><path d="M1156 1934.0l3 3.5 5-6.5" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="527.0" y="2066.0" width="236" height="28" rx="14" fill="#222" stroke="#222" stroke-width="2"/>
+<text x="645" y="2085.0" font-size="14" font-weight="600" fill="#fff" text-anchor="middle">Stage 4: Write and model</text>
+<rect x="520.0" y="2110.0" width="250" height="94" rx="5" fill="#fff" stroke="#111" stroke-width="2"/>
+<rect x="520.0" y="2110.0" width="250" height="40" rx="5" fill="#FFFF4D" stroke="#111" stroke-width="2"/>
+<text x="645" y="2136.0" font-size="16" font-weight="600" fill="#111" text-anchor="middle">Write requirements</text>
+<text x="645" y="2172.0" font-size="13" font-weight="400" fill="#333" text-anchor="middle">Stories or use cases,</text>
+<text x="645" y="2192.0" font-size="13" font-weight="400" fill="#333" text-anchor="middle">acceptance criteria, rules</text>
+<rect x="40" y="2128.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="205.0" y="2150.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">7.1</tspan>  Specify and Model Requirements</text>
+<rect x="830" y="2023.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="995.0" y="2045.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">10.48</tspan>  User Stories</text>
+<circle cx="1160" cy="2040.0" r="9" fill="#8450E8"/><path d="M1156 2040.0l3 3.5 5-6.5" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="830" y="2065.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="995.0" y="2087.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">10.47</tspan>  Use Cases and Scenarios</text>
+<circle cx="1160" cy="2082.0" r="9" fill="#8450E8"/><path d="M1156 2082.0l3 3.5 5-6.5" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="830" y="2107.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="995.0" y="2129.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">10.1</tspan>  Acceptance and Evaluation Criteria</text>
+<circle cx="1160" cy="2124.0" r="9" fill="#8450E8"/><path d="M1156 2124.0l3 3.5 5-6.5" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="830" y="2149.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="995.0" y="2171.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">10.9</tspan>  Business Rules Analysis</text>
+<circle cx="1160" cy="2166.0" r="9" fill="#8450E8"/><path d="M1156 2166.0l3 3.5 5-6.5" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="830" y="2191.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="995.0" y="2213.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">10.36</tspan>  Prototyping</text>
+<circle cx="1160" cy="2208.0" r="9" fill="#8450E8"/><path d="M1156 2208.0l3 3.5 5-6.5" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="830" y="2233.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="995.0" y="2255.0" font-size="13" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">10.30</tspan>  Non-Functional Requirements Analysis</text>
+<circle cx="1160" cy="2250.0" r="9" fill="#4B7A2B"/><path d="M1156 2250.0l3 3.5 5-6.5" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="430.0" y="2438.0" width="250" height="94" rx="5" fill="#fff" stroke="#111" stroke-width="2"/>
+<rect x="430.0" y="2438.0" width="250" height="40" rx="5" fill="#FFFF4D" stroke="#111" stroke-width="2"/>
+<text x="555" y="2464.0" font-size="16" font-weight="600" fill="#111" text-anchor="middle">Deeper modelling</text>
+<text x="555" y="2500.0" font-size="13" font-weight="400" fill="#333" text-anchor="middle">Pick models by the question,</text>
+<text x="555" y="2520.0" font-size="13" font-weight="400" fill="#333" text-anchor="middle">no need to draw them all</text>
+<rect x="40" y="2401.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="205.0" y="2423.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">7.4</tspan>  Define Requirements Architecture</text>
+<rect x="40" y="2443.0" width="330" height="126" rx="5" fill="#fff" stroke="#111" stroke-width="2"/>
+<text x="205.0" y="2467.0" font-size="14" font-weight="600" fill="#111" text-anchor="middle">Rules and permissions</text>
+<rect x="52" y="2481.0" width="306" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="205.0" y="2503.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">10.17</tspan>  Decision Modelling</text>
+<circle cx="52" cy="2498.0" r="9" fill="#929292"/><path d="M48 2498.0l3 3.5 5-6.5" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="52" y="2523.0" width="306" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="205.0" y="2545.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">10.39</tspan>  Roles and Permissions Matrix</text>
+<circle cx="52" cy="2540.0" r="9" fill="#929292"/><path d="M48 2540.0l3 3.5 5-6.5" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="830" y="2313.0" width="330" height="168" rx="5" fill="#fff" stroke="#111" stroke-width="2"/>
+<text x="995.0" y="2337.0" font-size="14" font-weight="600" fill="#111" text-anchor="middle">Data</text>
+<rect x="842" y="2351.0" width="306" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="995.0" y="2373.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">10.15</tspan>  Data Modelling</text>
+<circle cx="1148" cy="2368.0" r="9" fill="#4B7A2B"/><path d="M1144 2368.0l3 3.5 5-6.5" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="842" y="2393.0" width="306" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="995.0" y="2415.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">10.12</tspan>  Data Dictionary</text>
+<circle cx="1148" cy="2410.0" r="9" fill="#4B7A2B"/><path d="M1144 2410.0l3 3.5 5-6.5" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="842" y="2435.0" width="306" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="995.0" y="2457.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">10.13</tspan>  Data Flow Diagrams</text>
+<circle cx="1148" cy="2452.0" r="9" fill="#929292"/><path d="M1144 2452.0l3 3.5 5-6.5" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="830" y="2489.0" width="330" height="168" rx="5" fill="#fff" stroke="#111" stroke-width="2"/>
+<text x="995.0" y="2513.0" font-size="14" font-weight="600" fill="#111" text-anchor="middle">Behaviour and connections</text>
+<rect x="842" y="2527.0" width="306" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="995.0" y="2549.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">10.24</tspan>  Interface Analysis</text>
+<circle cx="1148" cy="2544.0" r="9" fill="#4B7A2B"/><path d="M1144 2544.0l3 3.5 5-6.5" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="842" y="2569.0" width="306" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="995.0" y="2591.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">10.44</tspan>  State Modelling</text>
+<circle cx="1148" cy="2586.0" r="9" fill="#929292"/><path d="M1144 2586.0l3 3.5 5-6.5" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="842" y="2611.0" width="306" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="995.0" y="2633.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">10.42</tspan>  Sequence Diagrams</text>
+<circle cx="1148" cy="2628.0" r="9" fill="#929292"/><path d="M1144 2628.0l3 3.5 5-6.5" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="520.0" y="2703.0" width="250" height="94" rx="5" fill="#fff" stroke="#111" stroke-width="2"/>
+<rect x="520.0" y="2703.0" width="250" height="40" rx="5" fill="#FFFF4D" stroke="#111" stroke-width="2"/>
+<text x="645" y="2729.0" font-size="16" font-weight="600" fill="#111" text-anchor="middle">Check requirements</text>
+<text x="645" y="2765.0" font-size="13" font-weight="400" fill="#333" text-anchor="middle">Requirements clear enough</text>
+<text x="645" y="2785.0" font-size="13" font-weight="400" fill="#333" text-anchor="middle">to write test cases from</text>
+<rect x="40" y="2712.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="205.0" y="2734.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">7.2</tspan>  Verify: is it written right?</text>
+<rect x="40" y="2754.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="205.0" y="2776.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">7.3</tspan>  Validate: is it the right thing?</text>
+<rect x="830" y="2733.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="995.0" y="2755.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">10.37</tspan>  Reviews</text>
+<circle cx="1160" cy="2750.0" r="9" fill="#8450E8"/><path d="M1156 2750.0l3 3.5 5-6.5" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="401.0" y="2891.0" width="308" height="28" rx="14" fill="#222" stroke="#222" stroke-width="2"/>
+<text x="555" y="2910.0" font-size="14" font-weight="600" fill="#fff" text-anchor="middle">Stage 5: Keep requirements alive</text>
+<rect x="430.0" y="2935.0" width="250" height="94" rx="5" fill="#fff" stroke="#111" stroke-width="2"/>
+<rect x="430.0" y="2935.0" width="250" height="40" rx="5" fill="#FFFF4D" stroke="#111" stroke-width="2"/>
+<text x="555" y="2961.0" font-size="16" font-weight="600" fill="#111" text-anchor="middle">Manage requirements</text>
+<text x="555" y="2997.0" font-size="13" font-weight="400" fill="#333" text-anchor="middle">Traceability matrix, backlog,</text>
+<text x="555" y="3017.0" font-size="13" font-weight="400" fill="#333" text-anchor="middle">impact assessment</text>
+<rect x="40" y="2869.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="205.0" y="2891.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">5.1</tspan>  Trace Requirements</text>
+<rect x="40" y="2911.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="205.0" y="2933.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">5.2</tspan>  Maintain Requirements</text>
+<rect x="40" y="2953.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="205.0" y="2975.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">5.3</tspan>  Prioritize Requirements</text>
+<rect x="40" y="2995.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="205.0" y="3017.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">5.4</tspan>  Assess Requirements Changes</text>
+<rect x="40" y="3037.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="205.0" y="3059.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">5.5</tspan>  Approve Requirements</text>
+<rect x="830" y="2932.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="995.0" y="2954.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">10.33</tspan>  Prioritization</text>
+<circle cx="1160" cy="2949.0" r="9" fill="#8450E8"/><path d="M1156 2949.0l3 3.5 5-6.5" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="830" y="2974.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="995.0" y="2996.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">10.2</tspan>  Backlog Management</text>
+<circle cx="1160" cy="2991.0" r="9" fill="#4B7A2B"/><path d="M1156 2991.0l3 3.5 5-6.5" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="513.5" y="3144.0" width="263" height="28" rx="14" fill="#222" stroke="#222" stroke-width="2"/>
+<text x="645" y="3163.0" font-size="14" font-weight="600" fill="#fff" text-anchor="middle">Stage 6: Solution and value</text>
+<rect x="520.0" y="3188.0" width="250" height="94" rx="5" fill="#fff" stroke="#111" stroke-width="2"/>
+<rect x="520.0" y="3188.0" width="250" height="40" rx="5" fill="#FFFF4D" stroke="#111" stroke-width="2"/>
+<text x="645" y="3214.0" font-size="16" font-weight="600" fill="#111" text-anchor="middle">Choose a solution</text>
+<text x="645" y="3250.0" font-size="13" font-weight="400" fill="#333" text-anchor="middle">Business case, including</text>
+<text x="645" y="3270.0" font-size="13" font-weight="400" fill="#333" text-anchor="middle">the do-nothing option</text>
+<rect x="40" y="3185.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="205.0" y="3207.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">7.5</tspan>  Define Design Options</text>
+<rect x="40" y="3227.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="205.0" y="3249.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">7.6</tspan>  Analyze Value, Recommend Solution</text>
+<rect x="830" y="3143.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="995.0" y="3165.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">10.7</tspan>  Business Cases</text>
+<circle cx="1160" cy="3160.0" r="9" fill="#4B7A2B"/><path d="M1156 3160.0l3 3.5 5-6.5" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="830" y="3185.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="995.0" y="3207.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">10.20</tspan>  Financial Analysis</text>
+<circle cx="1160" cy="3202.0" r="9" fill="#4B7A2B"/><path d="M1156 3202.0l3 3.5 5-6.5" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="830" y="3227.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="995.0" y="3249.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">10.16</tspan>  Decision Analysis</text>
+<circle cx="1160" cy="3244.0" r="9" fill="#4B7A2B"/><path d="M1156 3244.0l3 3.5 5-6.5" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="830" y="3269.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="995.0" y="3291.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">10.49</tspan>  Vendor Assessment</text>
+<circle cx="1160" cy="3286.0" r="9" fill="#929292"/><path d="M1156 3286.0l3 3.5 5-6.5" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="430.0" y="3403.0" width="250" height="94" rx="5" fill="#fff" stroke="#111" stroke-width="2"/>
+<rect x="430.0" y="3403.0" width="250" height="40" rx="5" fill="#FFFF4D" stroke="#111" stroke-width="2"/>
+<text x="555" y="3429.0" font-size="16" font-weight="600" fill="#111" text-anchor="middle">Evaluate after launch</text>
+<text x="555" y="3465.0" font-size="13" font-weight="400" fill="#333" text-anchor="middle">A set of measures and</text>
+<text x="555" y="3485.0" font-size="13" font-weight="400" fill="#333" text-anchor="middle">improvement actions</text>
+<rect x="40" y="3349.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="205.0" y="3371.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">8.1</tspan>  Measure Solution Performance</text>
+<rect x="40" y="3391.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="205.0" y="3413.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">8.2</tspan>  Analyze Performance Measures</text>
+<rect x="40" y="3433.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="205.0" y="3455.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">8.3</tspan>  Assess Solution Limitations</text>
+<rect x="40" y="3475.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="205.0" y="3497.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">8.4</tspan>  Assess Enterprise Limitations</text>
+<rect x="40" y="3517.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="205.0" y="3539.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">8.5</tspan>  Recommend Actions</text>
+<rect x="830" y="3433.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="995.0" y="3455.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">10.3</tspan>  Balanced Scorecard</text>
+<circle cx="1160" cy="3450.0" r="9" fill="#929292"/><path d="M1156 3450.0l3 3.5 5-6.5" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="509.0" y="3613.0" width="272" height="28" rx="14" fill="#222" stroke="#222" stroke-width="2"/>
+<text x="645" y="3632.0" font-size="14" font-weight="600" fill="#fff" text-anchor="middle">Stage 7: Improve, specialize</text>
+<rect x="520.0" y="3657.0" width="250" height="74" rx="5" fill="#fff" stroke="#111" stroke-width="2"/>
+<rect x="520.0" y="3657.0" width="250" height="40" rx="5" fill="#FFFF4D" stroke="#111" stroke-width="2"/>
+<text x="645" y="3683.0" font-size="16" font-weight="600" fill="#111" text-anchor="middle">Improve your BA practice</text>
+<text x="645" y="3719.0" font-size="13" font-weight="400" fill="#333" text-anchor="middle">A real project retrospective</text>
+<rect x="40" y="3665.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="205.0" y="3687.0" font-size="13" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">3.5</tspan>  Identify BA Performance Improvements</text>
+<rect x="830" y="3665.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="995.0" y="3687.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">10.27</tspan>  Lessons Learned</text>
+<circle cx="1160" cy="3682.0" r="9" fill="#4B7A2B"/><path d="M1156 3682.0l3 3.5 5-6.5" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="430.0" y="3799.0" width="250" height="94" rx="5" fill="#fff" stroke="#111" stroke-width="2"/>
+<rect x="430.0" y="3799.0" width="250" height="40" rx="5" fill="#FFFF4D" stroke="#111" stroke-width="2"/>
+<text x="555" y="3825.0" font-size="16" font-weight="600" fill="#111" text-anchor="middle">Build core competencies</text>
+<text x="555" y="3861.0" font-size="13" font-weight="400" fill="#333" text-anchor="middle">Practise in parallel</text>
+<text x="555" y="3881.0" font-size="13" font-weight="400" fill="#333" text-anchor="middle">from stage 0</text>
+<rect x="40" y="3787.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="205.0" y="3809.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">9.1</tspan>  Analytical thinking</text>
+<rect x="40" y="3829.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="205.0" y="3851.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">9.2</tspan>  Behavioural characteristics</text>
+<rect x="40" y="3871.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="205.0" y="3893.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">9.3</tspan>  Business knowledge</text>
+<rect x="830" y="3787.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="995.0" y="3809.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">9.4</tspan>  Communication</text>
+<rect x="830" y="3829.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="995.0" y="3851.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">9.5</tspan>  Interaction</text>
+<rect x="830" y="3871.0" width="330" height="34" rx="5" fill="#FBE5A2" stroke="#111" stroke-width="2"/>
+<text x="995.0" y="3893.0" font-size="14" font-weight="500" fill="#111" text-anchor="middle"><tspan fill="#7A6320" font-size="12">9.6</tspan>  Tools and technology</text>
+<rect x="120" y="3965" width="960" height="142" rx="5" fill="#fff" stroke="#111" stroke-width="2"/>
+<text x="600" y="3995" font-size="16" font-weight="600" fill="#111" text-anchor="middle">Choose the specialization closest to your work</text>
+<rect x="144.0" y="4013" width="296" height="34" rx="5" fill="#4136D4" stroke="#4136D4" stroke-width="2"/>
+<text x="292.0" y="4035" font-size="14" font-weight="600" fill="#fff" text-anchor="middle">11.1  Agile</text>
+<rect x="452.0" y="4013" width="296" height="34" rx="5" fill="#4136D4" stroke="#4136D4" stroke-width="2"/>
+<text x="600.0" y="4035" font-size="14" font-weight="600" fill="#fff" text-anchor="middle">11.2  Business Intelligence</text>
+<rect x="760.0" y="4013" width="296" height="34" rx="5" fill="#4136D4" stroke="#4136D4" stroke-width="2"/>
+<text x="908.0" y="4035" font-size="14" font-weight="600" fill="#fff" text-anchor="middle">11.3  Information Technology</text>
+<rect x="298.0" y="4057" width="296" height="34" rx="5" fill="#4136D4" stroke="#4136D4" stroke-width="2"/>
+<text x="446.0" y="4079" font-size="14" font-weight="600" fill="#fff" text-anchor="middle">11.4  Business Architecture</text>
+<rect x="606.0" y="4057" width="296" height="34" rx="5" fill="#4136D4" stroke="#4136D4" stroke-width="2"/>
+<text x="754.0" y="4079" font-size="14" font-weight="600" fill="#fff" text-anchor="middle">11.5  Business Process Management</text>
+<text x="600" y="4179" font-size="13" font-weight="400" fill="#555" text-anchor="middle">The learning order and priorities are this roadmap's suggestions; BABOK does not prescribe an order.</text></svg>

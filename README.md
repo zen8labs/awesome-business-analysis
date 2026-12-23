@@ -1,0 +1,383 @@
+
+
+# Awesome Business Analyst [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+
+**A step-by-step roadmap and curated list of resources for becoming a Business Analyst.**
+
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](#contributing)
+[![Based on BABOK v3](https://img.shields.io/badge/based%20on-BABOK%20v3-blue.svg)](#disclaimer)
+
+[Roadmap](#roadmap) · [Learning Path](#learning-path) · [Specializations](#specializations) · [General Resources](#general-resources) · [Contributing](#contributing)
+
+
+
+---
+
+New here? Start at [Stage 0](#stage-0-foundations) and work down.
+
+## Contents
+
+- [Roadmap](#roadmap)
+- [Learning Path](#learning-path)
+  - [Stage 0: Foundations](#stage-0-foundations)
+    - [1. BA Foundations](#ba-foundations)
+  - [Stage 1: Get Information](#stage-1-get-information)
+    - [2. Understand Stakeholders](#understand-stakeholders)
+    - [3. Elicit Information](#elicit-information)
+    - [4. Confirm and Communicate](#confirm-and-communicate)
+  - [Stage 2: Find the Right Problem](#stage-2-find-the-right-problem)
+    - [5. Analyze the Current State](#analyze-the-current-state)
+    - [6. Goals and Scope](#goals-and-scope)
+  - [Stage 3: Plan and Ground Rules](#stage-3-plan-and-ground-rules)
+    - [7. Plan the BA Work](#plan-the-ba-work)
+  - [Stage 4: Write and Model](#stage-4-write-and-model)
+    - [8. Write Requirements](#write-requirements)
+    - [9. Deeper Modelling](#deeper-modelling)
+    - [10. Check Requirements](#check-requirements)
+  - [Stage 5: Keep Requirements Alive](#stage-5-keep-requirements-alive)
+    - [11. Manage Requirements](#manage-requirements)
+  - [Stage 6: Solution and Value](#stage-6-solution-and-value)
+    - [12. Choose a Solution](#choose-a-solution)
+    - [13. Evaluate After Launch](#evaluate-after-launch)
+  - [Stage 7: Improve and Specialize](#stage-7-improve-and-specialize)
+    - [14. Improve Your BA Practice](#improve-your-ba-practice)
+    - [15. Build Core Competencies](#build-core-competencies)
+- [Specializations](#specializations)
+  - [Agile](#agile)
+  - [Business Intelligence](#business-intelligence)
+  - [Information Technology](#information-technology)
+  - [Business Architecture](#business-architecture)
+  - [Business Process Management](#business-process-management)
+- [General Resources](#general-resources)
+  - [Books](#books)
+  - [Courses](#courses)
+  - [Blogs and Websites](#blogs)
+  - [YouTube Channels](#youtube)
+  - [Communities](#communities)
+  - [Templates and Tools](#tools)
+  - [Certifications](#certifications)
+- [Contributing](#contributing)
+- [Disclaimer](#disclaimer)
+
+## Roadmap
+
+[![Business Analyst learning roadmap](ba-roadmap.svg)](ba-roadmap.pdf)
+
+*Click the image for the PDF version.*
+
+## Learning Path
+
+**Legend:** 📄 Article · 🎓 Course · 🎥 Video · 📚 Book · 🛠️ Tool or template · ⭐ Start here · 💰 Paid
+
+
+
+### Stage 0: Foundations
+
+
+
+#### 1. BA Foundations
+
+> What business analysis is, and the vocabulary every BA shares.
+
+- **Topics:** What is business analysis? · BACCM, stakeholder roles, requirement types
+
+**Resources**
+
+- _To be added_
+
+**[⬆ Back to top](#contents)**
+
+### Stage 1: Get Information
+
+
+
+#### 2. Understand Stakeholders
+
+> Know who is involved and how to work with them.
+
+- **Topics:** Plan Stakeholder Engagement · Manage Stakeholder Collaboration
+- **Techniques:** Stakeholder List, Map, Personas · Organizational Modelling
+
+**Resources**
+
+- _To be added_
+
+
+
+#### 3. Elicit Information
+
+> Draw out what people need, including what they don't say at first.
+
+- **Topics:** Prepare for Elicitation · Conduct Elicitation
+- **Techniques:** Interviews · Workshops · Document Analysis · Survey or Questionnaire · Brainstorming · Observation · Mind Mapping · Focus Groups · Collaborative Games · Data Mining
+
+**Resources**
+
+- _To be added_
+
+
+
+#### 4. Confirm and Communicate
+
+> Make sure everyone understands the same thing.
+
+- **Topics:** Confirm Elicitation Results · Communicate Business Analysis Information
+- **Techniques:** Glossary · Concept Modelling
+
+**Resources**
+
+- _To be added_
+
+**[⬆ Back to top](#contents)**
+
+### Stage 2: Find the Right Problem
+
+
+
+#### 5. Analyze the Current State
+
+> Find the real need behind the request.
+
+- **Topics:** Analyze Current State
+- **Techniques:** Root Cause Analysis · Process Modelling · Process Analysis · SWOT Analysis · Business Capability Analysis · Benchmarking and Market Analysis
+
+**Resources**
+
+- _To be added_
+
+
+
+#### 6. Goals and Scope
+
+> Set measurable objectives, boundaries and risks.
+
+- **Topics:** Define Future State · Assess Risks · Define Change Strategy
+- **Techniques:** Scope Modelling · Metrics and KPIs · Risk Analysis and Management · Business Model Canvas
+
+**Resources**
+
+- _To be added_
+
+**[⬆ Back to top](#contents)**
+
+### Stage 3: Plan and Ground Rules
+
+
+
+#### 7. Plan the BA Work
+
+> Decide how the work is done, who approves, and where things live.
+
+- **Topics:** Plan Business Analysis Approach · Plan Business Analysis Governance · Plan Business Analysis Information Management
+- **Techniques:** Item Tracking · Estimation · Functional Decomposition
+
+**Resources**
+
+- _To be added_
+
+**[⬆ Back to top](#contents)**
+
+### Stage 4: Write and Model
+
+
+
+#### 8. Write Requirements
+
+> Turn needs into clear, testable requirements.
+
+- **Topics:** Specify and Model Requirements
+- **Techniques:** User Stories · Use Cases and Scenarios · Acceptance and Evaluation Criteria · Business Rules Analysis · Prototyping · Non-Functional Requirements Analysis
+
+**Resources**
+
+- _To be added_
+
+
+
+#### 9. Deeper Modelling
+
+> Pick the model that answers your question.
+
+- **Topics:** Define Requirements Architecture
+- **Techniques:** Data Modelling · Data Dictionary · Data Flow Diagrams · Decision Modelling · Roles and Permissions Matrix · Interface Analysis · State Modelling · Sequence Diagrams
+
+**Resources**
+
+- _To be added_
+
+
+
+#### 10. Check Requirements
+
+> Verify they are written right; validate they are the right thing.
+
+- **Topics:** Verify Requirements · Validate Requirements
+- **Techniques:** Reviews
+
+**Resources**
+
+- _To be added_
+
+**[⬆ Back to top](#contents)**
+
+### Stage 5: Keep Requirements Alive
+
+
+
+#### 11. Manage Requirements
+
+> Trace, prioritize, change and approve.
+
+- **Topics:** Trace Requirements · Maintain Requirements · Prioritize Requirements · Assess Requirements Changes · Approve Requirements
+- **Techniques:** Prioritization · Backlog Management
+
+**Resources**
+
+- _To be added_
+
+**[⬆ Back to top](#contents)**
+
+### Stage 6: Solution and Value
+
+
+
+#### 12. Choose a Solution
+
+> Compare options and defend a recommendation.
+
+- **Topics:** Define Design Options · Analyze Potential Value and Recommend Solution
+- **Techniques:** Business Cases · Financial Analysis · Decision Analysis · Vendor Assessment
+
+**Resources**
+
+- _To be added_
+
+
+
+#### 13. Evaluate After Launch
+
+> Check that the solution delivers value.
+
+- **Topics:** Measure Solution Performance · Analyze Performance Measures · Assess Solution Limitations · Assess Enterprise Limitations · Recommend Actions to Increase Solution Value
+- **Techniques:** Balanced Scorecard
+
+**Resources**
+
+- _To be added_
+
+**[⬆ Back to top](#contents)**
+
+### Stage 7: Improve and Specialize
+
+
+
+#### 14. Improve Your BA Practice
+
+> Look back, learn and adjust.
+
+- **Topics:** Identify Business Analysis Performance Improvements
+- **Techniques:** Lessons Learned
+
+**Resources**
+
+- _To be added_
+
+
+
+#### 15. Build Core Competencies
+
+> Skills to practise from day one.
+
+- **Topics:** Thinking, behaviour, business knowledge, communication, interaction, tools
+
+**Resources**
+
+- _To be added_
+
+**[⬆ Back to top](#contents)**
+
+## Specializations
+
+Pick the one closest to your work.
+
+### Agile
+
+> Product teams, Scrum.
+
+- _To be added_
+
+### Business Intelligence
+
+> Reporting and data.
+
+- _To be added_
+
+### Information Technology
+
+> System implementation and integration.
+
+- _To be added_
+
+### Business Architecture
+
+> Strategy and enterprise transformation.
+
+- _To be added_
+
+### Business Process Management
+
+> Operations and process improvement.
+
+- _To be added_
+
+## General Resources
+
+Resources that cover more than one step.
+
+### Books
+
+- _To be added_
+
+### Courses
+
+- _To be added_
+
+
+
+### Blogs and Websites
+
+- _To be added_
+
+
+
+### YouTube Channels
+
+- _To be added_
+
+### Communities
+
+- _To be added_
+
+
+
+### Templates and Tools
+
+- _To be added_
+
+### Certifications
+
+- _To be added_
+
+**[⬆ Back to top](#contents)**
+
+## Contributing
+
+Contributions are welcome. Open an issue or a pull request to suggest a resource, report a broken link or fix a mistake.
+
+- Add one resource per line, in this format: `- 📄 [Title](link) - Author or site. Why it is worth it.`
+- Put it under the step it helps with most, and check that it isn't already listed.
+- Only suggest resources you have used yourself, and mark paid ones with 💰.
+
+## Disclaimer
+
+The roadmap follows the structure of BABOK Guide v3. The learning order and resources are additions that are not in the book. This repo does not contain the BABOK Guide; get the official copy from [IIBA](https://www.iiba.org/). BABOK is a trademark of the International Institute of Business Analysis. This repo is not affiliated with or endorsed by IIBA.

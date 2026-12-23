@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+
+# Keep copyrighted PDFs (such as the BABOK Guide) out of the repo
+*.pdf
+!ba-roadmap.pdf
