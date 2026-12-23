@@ -1,6 +1,6 @@
 ---
 name: add-ba-resource
-description: Add or fix learning resources in this awesome-business-analyst repo using its required format. Use whenever someone wants to add, suggest, move, update or remove a resource (article, course, video, book, tool, channel, community, certification), fix a broken link or typo in README.md, or prepare a pull request for this repo, even if they only paste a link.
+description: Add or fix learning resources in this awesome-business-analysis repo using its required format. Use whenever someone wants to add, suggest, move, update or remove a resource (article, course, video, book, tool, channel, community, certification), fix a broken link or typo in README.md, or prepare a pull request for this repo, even if they only paste a link.
 ---
 
 # Add a BA Resource

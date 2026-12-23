@@ -8,7 +8,7 @@ Thank you for helping people learn business analysis. You can contribute without
 - **Report a problem**, such as a broken link, an outdated course or a mistake.
 - **Improve the text**: clearer wording, typos, better descriptions.
 
-Not sure about something, or don't want to edit files? [Open an issue](https://github.com/zen8labs/awesome-business-analyst/issues/new) and describe it.
+Not sure about something, or don't want to edit files? [Open an issue](https://github.com/zen8labs/awesome-business-analysis/issues/new) and describe it.
 
 ## What makes a good resource
 
@@ -74,8 +74,8 @@ Guidelines:
 1. Fork the repository on GitHub, then clone your fork:
 
    ```bash
-   git clone https://github.com/<your-username>/awesome-business-analyst.git
-   cd awesome-business-analyst
+   git clone https://github.com/<your-username>/awesome-business-analysis.git
+   cd awesome-business-analysis
    ```
 
 2. Create a branch:
