@@ -394,9 +394,12 @@ The roadmap follows the structure of BABOK Guide v3. The learning order and reso
 
 ## Star History
 
-<a href="https://www.star-history.com/#zen8labs/awesome-business-analyst&Date">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=zen8labs/awesome-business-analyst&type=Date&theme=dark">
-    <img alt="Star history chart" src="https://api.star-history.com/svg?repos=zen8labs/awesome-business-analyst&type=Date" width="600">
-  </picture>
+## Star History
+
+<a href="https://www.star-history.com/?type=date&repos=zen8labs%2Fawesome-business-analysis">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=zen8labs/awesome-business-analysis&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=zen8labs/awesome-business-analysis&type=date&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=zen8labs/awesome-business-analysis&type=date&legend=top-left" />
+ </picture>
 </a>
