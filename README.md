@@ -85,7 +85,13 @@ New here? Start at [Stage 0](#stage-0-foundations) and work down.
 
 **Resources**
 
-- _To be added_
+- 📄 ⭐ [What is a Business Analyst?](https://www.bridging-the-gap.com/business-analyst-role/) - Bridging the Gap. The role, responsibilities and mindset of a BA on software projects.
+- 🎥 [Business Analysis Explained in Under 10 Minutes](https://www.youtube.com/watch?v=STVRW9UzS48) - David McLachlan. A quick overview of business analysis and what a BA does on a project.
+- 📄 [A Model for Effective Analysis: BACCM](https://www.iiba.org/knowledgehub/the-business-analysis-standard/2-understanding-business-analysis/2-2-a-model-for-effective-analysis-baccm/) - IIBA. The six core concepts and how they relate to each other.
+- 🎥 [Business Analysis Core Concept Model](https://www.youtube.com/watch?v=m2Ra1L6iix4) - IIBA. A seven-minute overview of the BACCM and how it connects to the knowledge areas.
+- 📄 [Requirements Infograph](https://www.iiba.org/contentassets/38e412c7b77d456297d953de5bf5ca61/requirement-types-infograph.pdf) - IIBA. One page with definitions, examples and tips for the four requirement types.
+- 📄 [Needs and Solutions, Requirements and Designs](https://www.iiba.org/professional-development/knowledge-centre/articles/needs-and-solutions/) - IIBA. How needs differ from requirements, and solutions from designs.
+- 🎓 💰 [Business Analysis Fundamentals](https://www.coursera.org/learn/business-analysis-fundamentals) - Microsoft on Coursera. A beginner course on core concepts, the BA role and stakeholders.
 
 **[⬆ Back to top](#contents)**
 
