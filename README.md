@@ -405,31 +405,52 @@ Pick the one closest to your work.
 
 > Product teams, Scrum.
 
-- _To be added_
+- 📄 ⭐ [What Do Business Analysts Do on an Agile Team?](https://agilealliance.org/agile-qa-what-do-business-analysts-do-on-an-agile-team/) - Agile Alliance. How a BA can work as product owner, team member or scrum master.
+- 📄 [The Scrum Guide](https://scrumguides.org/scrum-guide.html) - Ken Schwaber and Jeff Sutherland. The official definition of Scrum roles, events and artifacts.
+- 📄 [Principles behind the Agile Manifesto](https://agilemanifesto.org/principles.html) - Agile Manifesto authors. The twelve principles on one page.
+- 📄 [Product Owner vs. Business Analyst](https://www.scrum.org/resources/blog/product-owner-vs-business-analyst) - Scrum.org. What changes when a BA moves into the Product Owner role.
+- 🌐 [User Story Mapping](https://jpattonassociates.com/story-mapping/) - Jeff Patton. Articles, slides and a quick reference for mapping the user's journey.
+- 📄 [Agile Extension to the BABOK Guide](https://www.iiba.org/career-resources/a-business-analysis-professionals-foundation-for-success/agile-extension/) - IIBA. An overview of the strategy, initiative and delivery planning horizons.
 
 ### Business Intelligence
 
 > Reporting and data.
 
-- _To be added_
+- 📄 ⭐ [What Is Business Intelligence?](https://www.ibm.com/think/topics/business-intelligence) - IBM. How BI works, its benefits and challenges, and common use cases.
+- 📄 [Business Intelligence Requirements Gathering](https://www.insightsoftware.com/simba/blog/business-intelligence-requirements-gathering-what-to-do-before-building-dashboards/) - insightsoftware. Business, data, user and security assessments to do before building dashboards.
+- 🎓 [SQLBolt](https://sqlbolt.com/) - SQLBolt. Short interactive lessons for learning SQL in the browser.
+- 🎓 [Get Started with Microsoft Data Analytics](https://learn.microsoft.com/en-us/training/paths/data-analytics-microsoft/) - Microsoft Learn. A learning path on the data analyst role and Power BI.
+- 📄 [Understand Star Schema](https://learn.microsoft.com/en-us/power-bi/guidance/star-schema) - Microsoft Learn. Fact tables, dimension tables and why they matter for reporting.
+- 📄 [Dimensional Modeling Techniques](https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/) - Kimball Group. A reference index of the official Kimball techniques.
+- 📄 [Tips for Designing a Great Power BI Dashboard](https://learn.microsoft.com/en-us/power-bi/create-reports/service-dashboards-design-tips) - Microsoft Learn. How to fit a dashboard to its audience and pick the right visuals.
 
 ### Information Technology
 
 > System implementation and integration.
 
-- _To be added_
+- 📄 ⭐ [What is SDLC?](https://aws.amazon.com/what-is/sdlc/) - AWS. The phases of software development and how waterfall, iterative, spiral and agile models differ.
+- 📄 [What is a Product Requirements Document?](https://www.atlassian.com/agile/product-management/requirements) - Atlassian. What to include and how to keep the document short and useful.
+- 📄 [API Basics for Business Analysts](https://businessanalyst.techcanvass.com/api-basics-for-business-analysts/) - Techcanvass. Endpoints, methods, payloads and status codes, with a documentation checklist.
+- 📄 [The Beginner's Guide to API Integrations](https://prismatic.io/guides/api-integrations-beginners-guide/) - Prismatic. How systems exchange data, including authentication and protocols.
 
 ### Business Architecture
 
 > Strategy and enterprise transformation.
 
-- _To be added_
+- 📄 ⭐ [Introduction to the BIZBOK Guide](https://cdn.ymaws.com/www.businessarchitectureguild.org/resource/resmgr/bizbok15/BIZBOKv15_introduction.pdf) - Business Architecture Guild. A free 17-page PDF on what business architecture covers and how it is used.
+- 📄 [What is a Business Architect and How Do You Become One?](https://www.redhat.com/en/blog/business-architect-career) - Red Hat. How the role links strategy and execution.
+- 📄 [The Difference Between Business Architect and Business Analyst](https://learn.microsoft.com/en-us/archive/blogs/nickmalik/the-difference-between-business-architect-and-business-analyst) - Nick Malik. An opinion piece comparing the two roles, with a response to IIBA's objections.
+- 🌐 [TOGAF](https://www.opengroup.org/togaf) - The Open Group. The home of the enterprise architecture standard, with links to training and certification.
 
 ### Business Process Management
 
 > Operations and process improvement.
 
-- _To be added_
+- 📄 ⭐ [What is Business Process Management?](https://www.ibm.com/think/topics/business-process-management) - IBM. Types of BPM, its lifecycle and its benefits.
+- 📄 [BPMN 2.0 Symbols](https://camunda.com/bpmn/reference/) - Camunda. A complete symbol reference with examples.
+- 📄 [What is Lean?](https://www.lean.org/explore-lean/what-is-lean/) - Lean Enterprise Institute. Lean thinking, starting from what the customer values.
+- 📄 [Value Stream Mapping](https://www.lean.org/lexicon-terms/value-stream-mapping/) - Lean Enterprise Institute. How to diagram material and information flows, with guidelines for a lean flow.
+- 📚 [The DMAIC Methodology](https://pressbooks.ulib.csuohio.edu/applyingleansixsigmaoe/chapter/chapter-6-the-dmaic-methodology/) - Cleveland State University. A free textbook chapter on the five Six Sigma improvement phases.
 
 ## General Resources
 
