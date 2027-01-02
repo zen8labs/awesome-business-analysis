@@ -165,7 +165,14 @@ New here? Start at [Stage 0](#stage-0-foundations) and work down.
 
 **Resources**
 
-- _To be added_
+- 📄 ⭐ [How to Analyze an "As Is" Business Process](https://www.bridging-the-gap.com/as-is-business-process/) - Bridging the Gap. How and when to document the way work is done today.
+- 📄 [Problem Statements in UX Discovery](https://www.nngroup.com/articles/problem-statements/) - Nielsen Norman Group. How to frame the problem before looking for solutions.
+- 🛠️ [Root Cause Analysis Template & Examples](https://asana.com/resources/root-cause-analysis-template) - Asana. Five steps to find a root cause, using 5 Whys and fishbone diagrams.
+- 📄 [What Is Process Mapping?](https://www.atlassian.com/work-management/project-management/process-mapping) - Atlassian. Types of process maps, common symbols and seven steps to create one.
+- 🎥 [BPMN Diagram Tutorial](https://www.youtube.com/watch?v=6Juh83sxKkQ) - Lucid Software. A ten-minute introduction to events, gateways and swimlanes.
+- 📄 [SWOT Analysis](https://www.atlassian.com/work-management/strategic-planning/swot-analysis) - Atlassian. The four elements explained, with an example and steps to run your own.
+- 📄 [What is Business Capability?](https://www.leanix.net/en/wiki/ea/business-capability) - SAP LeanIX. What business capabilities are and how to define them in six steps.
+- 📄 [What Is Benchmarking?](https://asana.com/resources/benchmarking) - Asana. Types of benchmarking and how to compare your performance with others.
 
 
 
@@ -178,7 +185,16 @@ New here? Start at [Stage 0](#stage-0-foundations) and work down.
 
 **Resources**
 
-- _To be added_
+- 📄 ⭐ [Current State vs. Future State in Business Analysis](https://www.scrum.org/resources/blog/current-state-vs-future-state-business-analysis-why-you-need-both) - Scrum.org. Why you need both views and how to define a realistic future state.
+- 📄 [How to Perform a Gap Analysis](https://www.scrum.org/resources/blog/how-perform-gap-analysis) - Scrum.org. How to find what stands between today and the goal, and which gaps to close first.
+- 📄 [How to Write SMART Goals](https://www.atlassian.com/blog/teamwork/how-to-write-smart-goals) - Atlassian. A worked example of turning a vague goal into a measurable one.
+- 📄 [How to Create a System Context Diagram](https://www.bridging-the-gap.com/system-context-diagram/) - Bridging the Gap. How to show a system's boundary and its connections to other systems.
+- 📄 [What is Project Scope?](https://www.atlassian.com/work-management/project-management/project-scope) - Atlassian. Five steps to write a scope, including exclusions and constraints.
+- 📄 [What is a Key Performance Indicator?](https://www.kpi.org/kpi-basics/) - KPI.org. What makes a good KPI, with examples.
+- 📄 [Project Risk Management Process](https://asana.com/resources/project-risk-management-process) - Asana. How to identify, assess, prioritize and respond to risks.
+- 🛠️ [Pre-Mortem](https://www.atlassian.com/team-playbook/plays/pre-mortem) - Atlassian. A team exercise with templates to spot risks before a project starts.
+- 🎥 [Business Model Canvas Explained](https://www.youtube.com/watch?v=QoAOzMTLP5s) - Strategyzer. A two-minute overview from the company behind the canvas.
+- 🛠️ [Business Model Canvas Template](https://www.strategyzer.com/library/the-business-model-canvas) - Strategyzer. The official template to download and fill in.
 
 **[⬆ Back to top](#contents)**
 
