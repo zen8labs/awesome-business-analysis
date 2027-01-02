@@ -369,7 +369,11 @@ New here? Start at [Stage 0](#stage-0-foundations) and work down.
 
 **Resources**
 
-- _To be added_
+- 📄 ⭐ [Sprint Retrospective: How to Hold an Effective Meeting](https://www.atlassian.com/team-playbook/plays/retrospective) - Atlassian. A step-by-step session you can run with your team to agree on improvements.
+- 📄 [UX Retrospectives](https://www.nngroup.com/articles/ux-retrospectives/) - Nielsen Norman Group. How to plan a retrospective, turn it into an action plan and vary the format.
+- 📄 [Lessons Learned in Project Management](https://asana.com/resources/lessons-learned) - Asana. Five steps to identify, document, analyze, store and retrieve lessons, with survey questions.
+- 📄 [5 Whys Analysis](https://www.atlassian.com/team-playbook/plays/5-whys) - Atlassian. How to trace a recurring problem back to its underlying cause as a team.
+- 📄 [How to Measure the Performance of Business Analysis Professionals](https://www.iiba.org/iiba-business-analysis-member-articles/how-to-measure-the-performance-of-business-analysis-professionals/) - IIBA. A short overview of result areas, KPIs and behavioural skills to assess.
 
 
 
@@ -381,7 +385,15 @@ New here? Start at [Stage 0](#stage-0-foundations) and work down.
 
 **Resources**
 
-- _To be added_
+- 📄 ⭐ [The Most Critical Business Analysis Skills](https://www.bridging-the-gap.com/business-analyst-skills-important/) - Bridging the Gap. An overview of the core, technical and soft skills a new BA needs.
+- 📄 [Thinking Critically](https://ctb.ku.edu/en/table-of-contents/analyze/analyze-community-problems-and-solutions/think-critically/main) - Community Tool Box, University of Kansas. How to question assumptions, evidence and sources before deciding.
+- 📄 [Systems Thinking: What, Why, When, Where, and How?](https://thesystemsthinker.com/systems-thinking-what-why-when-where-and-how/) - The Systems Thinker. When systems thinking helps and how to start using its tools.
+- 📄 [How to Learn About a New Business Domain](https://www.bridging-the-gap.com/new-business-domain/) - Bridging the Gap. Questions that give you a big-picture view of an unfamiliar business.
+- 📄 [Active Listening](https://www.ccl.org/articles/leading-effectively-articles/coaching-others-use-active-listening-skills/) - Center for Creative Leadership. Six techniques, from paying attention to summarizing and sharing.
+- 📄 [Developing Facilitation Skills](https://ctb.ku.edu/en/table-of-contents/leadership/group-facilitation/facilitation-skills/main) - Community Tool Box, University of Kansas. How to plan a group session and keep everyone involved.
+- 📄 [Principled Negotiation](https://www.pon.harvard.edu/daily/negotiation-skills-daily/principled-negotiation-focus-interests-create-value/) - Program on Negotiation at Harvard Law School. How to focus on interests rather than positions, with a worked example.
+- 📄 [How to Improve Your Conflict Resolution Skills](https://www.atlassian.com/blog/teamwork/conflict-resolution-skills) - Atlassian. Five ways people react to conflict and the skills to work through it.
+- 📄 [Definition Tools for the Business Analyst](https://www.dummies.com/article/business-careers-money/business/general-business/definition-tools-for-the-business-analyst-162554/) - Dummies. Low-tech to high-tech options for writing, modelling and prototyping requirements.
 
 **[⬆ Back to top](#contents)**
 
