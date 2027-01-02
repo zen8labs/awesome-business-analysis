@@ -444,7 +444,7 @@ Resources that cover more than one step.
 
 ### Certifications
 
-- _To be added_
+- 🛠️ [CBAP and CCBA exam trainer](https://elikalinn.com/resources/cbap-ccba-exam-trainer/) - Eli Kalinn. 815 free practice questions with explanations by BABOK knowledge area, and timed mock exams.
 
 **[⬆ Back to top](#contents)**
 
