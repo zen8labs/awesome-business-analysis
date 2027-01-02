@@ -458,37 +458,67 @@ Resources that cover more than one step.
 
 ### Books
 
-- _To be added_
+- 📚 💰 [A Guide to the Business Analysis Body of Knowledge (BABOK Guide)](https://www.iiba.org/career-resources/a-business-analysis-professionals-foundation-for-success/babok/) - IIBA. The global standard that this roadmap follows.
+- 📚 💰 [Business Analysis For Dummies](https://www.dummies.com/book/business-careers-money/business/general-business/business-analysis-for-dummies-282030) - Dummies. A plain-language introduction, with free articles from the book on the same page.
+- 📚 💰 [Software Requirements, 3rd Edition](https://www.microsoftpressstore.com/store/software-requirements-9780735679665) - Karl Wiegers and Joy Beatty. A detailed reference on requirements work, with a free sample chapter.
+- 📚 💰 [Software Requirements Essentials](https://www.informit.com/store/software-requirements-essentials-core-practices-for-9780138190149) - Karl Wiegers and Candase Hokanson. Twenty core practices for planning, eliciting, specifying and managing requirements.
+- 📚 💰 [Mastering the Requirements Process, 3rd Edition](https://www.informit.com/store/mastering-the-requirements-process-getting-requirements-9780321815743) - Suzanne Robertson and James Robertson. A full process for finding and writing testable requirements.
+- 📄 [Business Analysis Reading List](https://www.bcs.org/articles-opinion-and-research/business-analysis-reading-list/) - BCS. Books and other resources picked by BCS experts.
 
 ### Courses
 
-- _To be added_
+- 🎓 [Business Analysis Fundamentals](https://alison.com/course/business-analysis-fundamentals) - Alison. A free beginner course of three to four hours on strategic context and process modelling.
+- 🎓 [Get Started as a Salesforce Business Analyst](https://trailhead.salesforce.com/content/learn/trails/get-started-as-a-salesforce-business-analyst) - Salesforce Trailhead. A learning trail for BAs who work on Salesforce projects.
+- 🎓 💰 [Fundamentals of Business Analysis](https://www.coursera.org/learn/fundamentals-of-business-analysis) - Starweaver on Coursera. A one-module introduction to the BA role and how it supports change.
 
 
 
 ### Blogs and Websites
 
-- _To be added_
+- 🌐 [KnowledgeHub](https://www.iiba.org/knowledgehub/) - IIBA. The BABOK Guide, key concepts, tools and career resources in one place.
+- 🌐 [Analyst Catalyst Blog](https://www.iiba.org/business-analysis-blogs/) - IIBA. Articles on AI, certification, careers and project work.
+- 🌐 [Bridging the Gap Blog](https://www.bridging-the-gap.com/blog/) - Laura Brandenburg. Practical articles for new and growing business analysts.
+- 🌐 [Modern Analyst](https://www.modernanalyst.com/Resources/Articles.aspx) - Modern Analyst. A large article library for business and systems analysts.
+- 🌐 [Adrian Reed's Blog](https://www.adrianreed.co.uk/) - Adrian Reed. Articles on business analysis, business change and management.
+- 🌐 [Mountain Goat Software Blog](https://www.mountaingoatsoftware.com/blog) - Mike Cohn. Articles on agile teams, backlogs and user stories.
+- 🌐 [NN/G Articles](https://www.nngroup.com/articles/) - Nielsen Norman Group. Research-based articles on user research, workshops and design.
 
 
 
 ### YouTube Channels
 
-- _To be added_
+- 🌐 [IIBA](https://www.youtube.com/@iiba) - IIBA. The official channel of the association behind the BABOK Guide.
+- 🌐 [Bridging the Gap](https://www.youtube.com/@bridgingthegapba) - Laura Brandenburg. Videos on workflows, use cases, requirements and BA careers.
+- 🌐 [BA BLOCKS](https://www.youtube.com/@BABlocks) - BA BLOCKS. Videos for aspiring and practising business analysts.
+- 🌐 [The BA Guide](https://www.youtube.com/@TheBAGuide) - Jeremy Aschenbrenner. Business analysis and career training videos.
+- 🌐 [The Agile Business Analyst](https://www.youtube.com/@TheAgileBusinessAnalyst) - Stefano. Videos on business analysis in agile teams.
+- 🌐 [Mountain Goat Software](https://www.youtube.com/@MountainGoatSoftware) - Mike Cohn. Practical guidance on planning and working with agile and Scrum.
+- 🌐 [NNgroup](https://www.youtube.com/@NNgroup) - Nielsen Norman Group. Short videos on user research and UX concepts.
 
 ### Communities
 
-- _To be added_
+- 🌐 [IIBA Chapters](https://www.iiba.org/business-analysis-membership/chapters/) - IIBA. Local groups for events and networking, aimed at IIBA members.
+- 🌐 [Agile Business Analysis Community](https://www.agilebusiness.org/communities/agile-business-analysis-community/) - Agile Business Consortium. A free online forum and peer meet-ups, with registration.
 
 
 
 ### Templates and Tools
 
-- _To be added_
+- 🛠️ [Business Requirements Document Templates](https://www.smartsheet.com/content/business-requirement-document-templates) - Smartsheet. Free BRD templates in several formats, including agile and simple versions.
+- 🛠️ [Business Analysis Templates](https://www.modernanalyst.com/Resources/Templates/tabid/146/Default.aspx) - Modern Analyst. A template collection that includes several for AI product requirements.
+- 🛠️ 💰 [Volere Requirements Specification Template](https://www.volere.org/templates/volere-requirements-specification-template/) - James and Suzanne Robertson. A detailed specification guide, with a long extract to read for free.
+- 🛠️ [Atlassian Team Playbook](https://www.atlassian.com/team-playbook) - Atlassian. Free workshop guides for goals, roles, decisions and retrospectives.
+- 🛠️ [draw.io](https://www.drawio.com/) - draw.io. A free diagramming tool for process, data and context diagrams.
+- 🛠️ [bpmn.io Demo Editor](https://demo.bpmn.io/) - bpmn.io. Draw and export BPMN 2.0 diagrams in the browser.
 
 ### Certifications
 
-- _To be added_
+- 🏅 💰 [ECBA](https://www.iiba.org/business-analysis-certifications/ecba/) - IIBA. The entry-level business analysis certification.
+- 🏅 💰 [CCBA](https://www.iiba.org/business-analysis-certifications/ccba/) - IIBA. For analysts with two to three years of experience.
+- 🏅 💰 [CBAP](https://www.iiba.org/business-analysis-certifications/cbap/) - IIBA. For senior analysts with 7,500 hours of experience in the last ten years.
+- 🏅 💰 [IIBA-AAC](https://www.iiba.org/business-analysis-certifications/agile-analysis/) - IIBA. Agile analysis skills in any framework.
+- 🏅 💰 [BCS Business Analysis Certifications](https://www.bcs.org/qualifications-and-certifications/certifications-for-professionals/business-analysis/) - BCS. A path from foundation to expert level.
+- 🏅 💰 [CPRE](https://cpre.ireb.org/en) - IREB. A requirements engineering certification, also aimed at BAs, testers and project managers.
 
 **[⬆ Back to top](#contents)**
 
