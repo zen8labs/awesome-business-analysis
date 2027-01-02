@@ -108,7 +108,10 @@ New here? Start at [Stage 0](#stage-0-foundations) and work down.
 
 **Resources**
 
-- _To be added_
+- 📄 ⭐ [Stakeholder Analysis for UX Projects](https://www.nngroup.com/articles/stakeholder-analysis/) - Nielsen Norman Group. How to identify your key stakeholders and understand how they affect your work.
+- 📄 [Project Stakeholder: Definition, Analysis & Mapping](https://asana.com/resources/project-stakeholder) - Asana. Four steps from listing stakeholders to planning how to communicate with them.
+- 📄 [RACI Chart](https://www.atlassian.com/work-management/project-management/raci-chart) - Atlassian. How to show who is responsible, accountable, consulted and informed for each task.
+- 📄 [Personas: Study Guide](https://www.nngroup.com/articles/personas-study-guide/) - Nielsen Norman Group. An ordered reading list on what personas are and how to create and use them.
 
 
 
@@ -121,7 +124,15 @@ New here? Start at [Stage 0](#stage-0-foundations) and work down.
 
 **Resources**
 
-- _To be added_
+- 📄 ⭐ [The Top 5 Elicitation Techniques](https://www.bridging-the-gap.com/elicitation-techniques-business-analysts/) - Bridging the Gap. Five techniques to get started on almost any project.
+- 📄 [What Questions Do I Ask During Requirements Elicitation?](https://www.bridging-the-gap.com/what-questions-do-i-ask-during-requirements-elicitation/) - Bridging the Gap. How to prepare a question list before meeting stakeholders.
+- 📄 [Elicitation Techniques](https://sites.nd.edu/businessanalysis/?page_id=321) - University of Notre Dame. Brainstorming, document analysis, focus groups, observation and more, with PDF guides to download.
+- 🎥 [How I Conduct a Requirements Gathering Interview](https://www.youtube.com/watch?v=iIAbSOvf96E) - The Agile Business Analyst. A seven-minute walk through an interview based on a real-life scenario.
+- 📄 [Stakeholder Interviews 101](https://www.nngroup.com/articles/stakeholder-interviews/) - Nielsen Norman Group. Why and how to interview stakeholders about their goals and context.
+- 📄 [Workshop Facilitation 101](https://www.nngroup.com/articles/workshop-facilitation-101/) - Nielsen Norman Group. Principles and tools for running a workshop with confidence.
+- 📄 [Contextual Inquiry](https://www.nngroup.com/articles/contextual-inquiry/) - Nielsen Norman Group. How to observe and interview people while they do their work.
+- 📄 [28 Tips for Creating Great Qualitative Surveys](https://www.nngroup.com/articles/qualitative-surveys/) - Nielsen Norman Group. How to write and test open-ended survey questions.
+- 📄 [Cognitive Maps, Mind Maps, and Concept Maps](https://www.nngroup.com/articles/cognitive-mind-concept/) - Nielsen Norman Group. How the three mapping techniques differ and when to use each.
 
 
 
@@ -134,7 +145,10 @@ New here? Start at [Stage 0](#stage-0-foundations) and work down.
 
 **Resources**
 
-- _To be added_
+- 📄 ⭐ [The Glossary: A Gateway to Clear Requirements and Communication](https://www.bridging-the-gap.com/glossary/) - Bridging the Gap. What a glossary contains and how it keeps everyone using the same terms.
+- 📄 [Effective Requirements Review Sessions](https://businessanalystblog.squarespace.com/blog/2014/2/16/organizing-effective-requirements-review-sessions-before-during-after) - Business Analyst Learnings. What to do before, during and after a walkthrough to confirm requirements with stakeholders.
+- 🛠️ [Stakeholder Communications Plan](https://www.atlassian.com/team-playbook/plays/stakeholder-communications-plan) - Atlassian. A 30-minute team exercise to decide who needs which information, when and through which channel.
+- 📄 [Ubiquitous Language](https://martinfowler.com/bliki/UbiquitousLanguage.html) - Martin Fowler. A short note on sharing one vocabulary between developers and users.
 
 **[⬆ Back to top](#contents)**
 
