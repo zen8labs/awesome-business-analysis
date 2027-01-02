@@ -328,7 +328,13 @@ New here? Start at [Stage 0](#stage-0-foundations) and work down.
 
 **Resources**
 
-- _To be added_
+- 📄 ⭐ [How to Write a Business Case](https://www.projectmanager.com/blog/how-to-write-a-business-case) - ProjectManager. The steps to build a business case, with an example and a template.
+- 📄 [Business Case Options Analysis](https://umbrex.com/resources/the-busy-consultants-guide-to-writing-business-cases/options-alternatives/) - Umbrex. How to set a "do nothing" baseline and compare build, buy and partner options.
+- 📄 [Knowing When to Build vs. Buy Software](https://onlinedegrees.sandiego.edu/build-vs-buy-decision-framework/) - University of San Diego. The case for each side and the questions that guide the decision.
+- 📄 [How to Write a Cost/Benefit Analysis for a Business Case](https://www.dummies.com/article/business-careers-money/business/general-business/how-to-write-a-costbenefit-analysis-for-a-business-case-162460/) - Dummies. Key financial terms and how to estimate one-time and ongoing costs.
+- 📄 [Measuring ROI: Four Metrics](https://www.computerworld.com/article/1563506/measuring-roi-four-metrics.html) - Computerworld. Payback, ROI, NPV and IRR compared on the same two projects.
+- 📄 [What is a Decision-Making Matrix?](https://www.atlassian.com/work-management/project-management/decision-matrix) - Atlassian. How to score options against weighted criteria.
+- 📄 [Weighted Scoring for Vendor Selection](https://www.gep.com/blog/strategy/weighted-scoring-model-for-vendor-selection-criteria-best-practices) - GEP. How to set, justify and defend criteria weights when choosing a vendor.
 
 
 
@@ -341,7 +347,12 @@ New here? Start at [Stage 0](#stage-0-foundations) and work down.
 
 **Resources**
 
-- _To be added_
+- 📄 ⭐ [What Is Post Implementation Review?](https://www.atlassian.com/work-management/project-management/post-implementation-review) - Atlassian. The steps to check results after a project and share what was learned.
+- 📚 [Evaluating the Solution](https://biz.libretexts.org/Workbench/Business_and_Requirement_Analysis/09%3A_Evaluating_the_Solution) - Business LibreTexts. A free textbook chapter on scope checks, evaluation criteria, gaps and readiness.
+- 📄 [What is Benefits Management and Project Success?](https://www.apm.org.uk/resources/what-is-project-management/what-is-benefits-management-and-project-success/) - Association for Project Management. How benefits are defined, planned, tracked and realised.
+- 📄 [Programme and Project Benefits Evaluation](https://www.finance-ni.gov.uk/articles/programme-and-project-benefits-evaluation) - Northern Ireland Department of Finance. How to compare actual benefits with the baseline and the business case.
+- 📄 [Balanced Scorecard Basics](https://balancedscorecard.org/bsc-basics-overview/) - Balanced Scorecard Institute. Perspectives, objectives, strategy maps and measures explained.
+- 🎥 [What is a Balanced Scorecard?](https://www.youtube.com/watch?v=SIPcT92E18w) - Bernard Marr. A nine-minute explanation of the four perspectives in simple terms.
 
 **[⬆ Back to top](#contents)**
 
