@@ -211,7 +211,17 @@ New here? Start at [Stage 0](#stage-0-foundations) and work down.
 
 **Resources**
 
-- _To be added_
+- 📄 ⭐ [How to Compile Your Business Analysis Work Plan](https://www.dummies.com/article/business-careers-money/business/general-business/how-to-compile-your-business-analysis-work-plan-162530) - Dummies. How to list your tasks, estimate the time and agree on the plan.
+- 📄 [9 Steps to Planning](https://www.iiba.org/contentassets/86fdd690eaf447bb91da1e0a4a993df7/9-steps-to-planning.pdf) - IIBA. A short PDF guide to planning the business analysis approach.
+- 📄 [Approaches to Your Work](https://www.iiba.org/knowledgehub/the-business-analysis-standard/4-implementing-business-analysis/4-2-approaches-to-your-work/) - IIBA. How predictive, adaptive and hybrid approaches differ.
+- 🎥 [How to Do Business Analysis Planning](https://www.youtube.com/watch?v=4s0gq8653Vo) - Business Analysis Excellence. A 16-minute lesson on the BABOK planning and monitoring tasks.
+- 🛠️ [DACI Decision-Making Framework](https://www.atlassian.com/team-playbook/plays/daci) - Atlassian. A template to agree on who drives, approves, contributes to and is informed of a decision.
+- 📄 [Change Control Process](https://asana.com/resources/change-control-process) - Asana. Five steps to submit, assess and decide on change requests.
+- 📄 [RAID Log](https://asana.com/resources/raid-log) - Asana. How to track risks, assumptions, issues and decisions in one place, with an example.
+- 📄 [Work Breakdown Structure](https://www.atlassian.com/work-management/project-management/work-breakdown-structure) - Atlassian. How to break a project down into smaller, manageable parts.
+- 📄 [Functional Decomposition Diagram](https://mockflow.com/blog/functional-decomposition-diagram) - MockFlow. How to split a system into functions and sub-functions, with an example.
+- 📄 [3-Point Estimating](https://nulab.com/learn/project-management/3-point-estimating/) - Nulab. How to estimate from optimistic, pessimistic and most likely figures.
+- 📄 [Planning Poker](https://www.mountaingoatsoftware.com/agile/story-points/planning-poker) - Mike Cohn. How agile teams estimate together and use disagreement to improve the result.
 
 **[⬆ Back to top](#contents)**
 
