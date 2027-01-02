@@ -302,7 +302,16 @@ New here? Start at [Stage 0](#stage-0-foundations) and work down.
 
 **Resources**
 
-- _To be added_
+- 📄 ⭐ [The 6 Most Important Requirements Practices](https://modernanalyst.com/Resources/Articles/tabid/115/ID/6074/The-6-Most-Important-Requirements-Practices.aspx) - Karl Wiegers. Why to prioritize, review and plan for change on every project.
+- 📄 [How to Ensure Your Requirements Have Traceability](https://www.dummies.com/article/business-careers-money/business/general-business/how-to-ensure-your-business-analysis-requirements-have-traceability-162522) - Dummies. How to link requirements and use the links to analyse the impact of a change.
+- 🛠️ [Requirements Traceability Matrix](https://www.projectmanager.com/blog/requirements-traceability-matrix) - ProjectManager. What to include in the matrix, with an example and a template.
+- 🎥 [What is a Requirements Traceability Matrix?](https://www.youtube.com/watch?v=4rG908JVL1A) - Online PM Courses. A six-minute explanation of the matrix and how to create your own.
+- 📄 [What is MoSCoW Prioritization?](https://www.agilebusiness.org/resource/what-is-moscow-prioritization/) - Agile Business Consortium. The Must, Should, Could and Won't Have rules, with tips for agreeing on priorities.
+- 📄 [5 Prioritization Methods](https://www.nngroup.com/articles/prioritization-methods/) - Nielsen Norman Group. How five methods work, including RICE and the impact-effort matrix, and when to use each.
+- 📄 [How to Manage Change Requests](https://www.bridging-the-gap.com/how-to-manage-change-requests/) - Bridging the Gap. How to scope a change, assess its impact and get a decision.
+- 📄 [How to Get Meaningful Sign-Off on Requirements](https://www.bridging-the-gap.com/meaningful-sign-off-on-requirements/) - Bridging the Gap. Three tips for turning approval into real buy-in, including on agile projects.
+- 📄 [Product Backlog](https://www.atlassian.com/agile/scrum/backlogs) - Atlassian. What a backlog contains and how to create and prioritize one.
+- 📄 [Product Backlog Refinement](https://www.scrum.org/resources/product-backlog-refinement) - Scrum.org. A short explanation of how backlog items gain detail over time.
 
 **[⬆ Back to top](#contents)**
 
