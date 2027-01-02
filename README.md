@@ -238,7 +238,16 @@ New here? Start at [Stage 0](#stage-0-foundations) and work down.
 
 **Resources**
 
-- _To be added_
+- 📄 ⭐ [User Stories](https://www.mountaingoatsoftware.com/agile/user-stories) - Mike Cohn. What user stories are, how to write them and how to improve weak ones.
+- 📄 [Acceptance Criteria for User Stories](https://www.mountaingoatsoftware.com/agile/user-stories/acceptance-criteria) - Mike Cohn. How to add enough detail to know when a story is done.
+- 📄 [INVEST in Good Stories](https://xp123.com/invest-in-good-stories-and-smart-tasks/) - XP123. Six qualities to check in every user story.
+- 📄 [Given When Then](https://martinfowler.com/bliki/GivenWhenThen.html) - Martin Fowler. A simple structure for describing expected behaviour with examples.
+- 🎥 [How I Write Great User Stories with Strong Acceptance Criteria](https://www.youtube.com/watch?v=rh3AUDS_bMA) - Angelo the BA. A ten-minute lesson on writing acceptance criteria.
+- 📄 [How to Write a Use Case](https://www.bridging-the-gap.com/what-is-a-use-case/) - Bridging the Gap. A step-by-step tutorial with examples and a template.
+- 🎥 [UML Use Case Diagrams](https://www.youtube.com/watch?v=4emxjxonNRI) - Lucid Software. Systems, actors, use cases and their relationships in 13 minutes.
+- 📄 [How to Build the Business Rules Component](https://www.dummies.com/article/business-careers-money/business/general-business/how-to-build-the-business-rules-component-report-of-a-business-analysis-162553) - Dummies. How to discover business rules and write them down.
+- 📄 [Identify Non-Functional Requirements](https://learn.microsoft.com/en-us/training/modules/work-with-requirements/4-non-functional-requirements) - Microsoft Learn. A short unit with examples and a practice exercise.
+- 📄 [UX Prototypes: Low Fidelity vs. High Fidelity](https://www.nngroup.com/articles/ux-prototype-hi-lo-fidelity/) - Nielsen Norman Group. The benefits of rough and detailed prototypes.
 
 
 
@@ -251,7 +260,17 @@ New here? Start at [Stage 0](#stage-0-foundations) and work down.
 
 **Resources**
 
-- _To be added_
+- 📄 ⭐ [How Data Modeling Fits Into the Business Analysis Process](https://www.bridging-the-gap.com/data-modeling-business-analysis-process/) - Bridging the Gap. A case study on choosing the right technique for a project.
+- 📄 [How to Create an Entity Relationship Diagram](https://www.bridging-the-gap.com/erd-entity-relationship-diagram/) - Bridging the Gap. The key elements of an ERD and how to draw one.
+- 🎥 [Entity Relationship Diagram Tutorial](https://www.youtube.com/watch?v=xsg9BDiwiJE) - Lucid Software. Entities, attributes and cardinality in six minutes.
+- 📄 [What is a Data Dictionary?](https://www.bridging-the-gap.com/data-dictionary/) - Bridging the Gap. The key elements of a data dictionary, with an example.
+- 📄 [What is Data Flow Diagram?](https://www.visual-paradigm.com/guide/data-flow-diagram/what-is-data-flow-diagram/) - Visual Paradigm. Symbols, levels and guidelines for drawing data flows.
+- 📄 [DMN Tutorial](https://camunda.com/dmn/) - Camunda. An introduction to decision tables and decision requirements diagrams.
+- 📄 [Roles and Permissions Matrix](https://businessanalystblog.squarespace.com/ba-techniques/2018/1/12/roles-permissions-matrix) - Business Analyst Learnings. How to map roles to the activities they may perform.
+- 🛠️ [Interface Analysis Guide](https://sites.nd.edu/businessanalysis/files/2025/03/Interface-Analysis-Guide.pdf) - University of Notre Dame. A one-page checklist for analysing how systems connect.
+- 📄 [Data Mapping Explained](https://www.bridging-the-gap.com/data-mapping/) - Bridging the Gap. How to match data between two systems and spot problems early.
+- 📄 [What is State Machine Diagram?](https://www.visual-paradigm.com/guide/uml-unified-modeling-language/what-is-state-machine-diagram/) - Visual Paradigm. How to show the states of an object and what moves it between them.
+- 📄 [What is Sequence Diagram?](https://www.visual-paradigm.com/guide/uml-unified-modeling-language/what-is-sequence-diagram/) - Visual Paradigm. Notation for messages exchanged over time, with a hotel system example.
 
 
 
@@ -264,7 +283,9 @@ New here? Start at [Stage 0](#stage-0-foundations) and work down.
 
 **Resources**
 
-- _To be added_
+- 📄 ⭐ [How to Conduct a Requirements Review](https://www.bridging-the-gap.com/requirements-review/) - Bridging the Gap. How to run a review session and handle common problems.
+- 🛠️ [Checklist: Qualities of Good Requirements](https://people.computing.clemson.edu/~johnmc/courses/Publish/openup/guidances/checklists/good_requirements_594ACCBD.html) - OpenUP, hosted by Clemson University. Questions to verify that each requirement is clear, consistent and testable.
+- 📄 [The Four Big Risks](https://www.svpg.com/four-big-risks/) - Silicon Valley Product Group. Value, usability, feasibility and viability questions to ask when validating.
 
 **[⬆ Back to top](#contents)**
 
